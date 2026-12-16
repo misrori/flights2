@@ -1,540 +1,540 @@
 id,name,city,country,continent,region,lon,lat,rank
-MAD,Adolfo Suárez Madrid–Barajas,Madrid,Spain,Europe,Southern Europe,-3.566667,40.493611,19
 CAI,Cairo International,Cairo,Egypt,Africa,Northern Africa,31.405556,30.121944,19
-JED,King Abdulaziz International,Jeddah,Saudi Arabia,Asia,Western Asia,39.156667,21.679444,24
-BCN,Barcelona–El Prat,Barcelona,Spain,Europe,Southern Europe,2.078333,41.296944,27
-DEL,Indira Gandhi International,New Delhi,India,Asia,Southern Asia,77.103056,28.566389,27
-FCO,Leonardo da Vinci–Fiumicino Airport,Rome,Italy,Europe,Southern Europe,12.238889,41.800278,29
-DUB,Dublin,Dublin,Ireland,Europe,Northern Europe,-6.27,53.421389,30
-TLV,Ben Gurion,Tel Aviv,Israel,Asia,Western Asia,34.880556,32.007222,32
-ATH,Athens International,Athens,Greece,Europe,Southern Europe,23.944444,37.936389,37
-DXB,Dubai International,Dubai,United Arab Emirates,Asia,Western Asia,55.364444,25.252778,37
-LHR,Heathrow,London,United Kingdom,Europe,Northern Europe,-0.461389,51.4775,39
-LIS,Lisbon Portela,Lisbon,Portugal,Europe,Southern Europe,-9.134167,38.774167,41
-BOM,Chhatrapati Shivaji International,Mumbai,India,Asia,Southern Asia,72.868056,19.088611,47
+MAD,Adolfo Suárez Madrid–Barajas,Madrid,Spain,Europe,Southern Europe,-3.566667,40.493611,21
+JED,King Abdulaziz International,Jeddah,Saudi Arabia,Asia,Western Asia,39.156667,21.679444,23
+DEL,Indira Gandhi International,New Delhi,India,Asia,Southern Asia,77.103056,28.566389,26
+BCN,Barcelona–El Prat,Barcelona,Spain,Europe,Southern Europe,2.078333,41.296944,28
+FCO,Leonardo da Vinci–Fiumicino Airport,Rome,Italy,Europe,Southern Europe,12.238889,41.800278,30
+TLV,Ben Gurion,Tel Aviv,Israel,Asia,Western Asia,34.880556,32.007222,30
+DUB,Dublin,Dublin,Ireland,Europe,Northern Europe,-6.27,53.421389,33
+DXB,Dubai International,Dubai,United Arab Emirates,Asia,Western Asia,55.364444,25.252778,36
+ATH,Athens International,Athens,Greece,Europe,Southern Europe,23.944444,37.936389,39
+LHR,Heathrow,London,United Kingdom,Europe,Northern Europe,-0.461389,51.4775,40
+LIS,Lisbon Portela,Lisbon,Portugal,Europe,Southern Europe,-9.134167,38.774167,42
+BOM,Chhatrapati Shivaji International,Mumbai,India,Asia,Southern Asia,72.868056,19.088611,45
+SAW,Sabiha Gökçen International,Istanbul,Turkey,Asia,Western Asia,29.309167,40.898611,46
 IST,Istanbul Airport,Istanbul,Turkey,Asia,Western Asia,28.751944,41.275278,48
-CDG,Charles de Gaulle Airport,Paris,France,Europe,Western Europe,2.547778,49.009722,48
-SAW,Sabiha Gökçen International,Istanbul,Turkey,Asia,Western Asia,29.309167,40.898611,49
-CPH,Airport Copenhagen,Copenhagen,Denmark,Europe,Northern Europe,12.650278,55.620278,53
-AMS,Amsterdam Airport Schiphol,Amsterdam,Netherlands,Europe,Western Europe,4.764167,52.308056,53
-CMN,Mohammed V International,Casablanca,Morocco,Africa,Northern Africa,-7.59,33.3675,57
-BER,Berlin Brandenburg,Berlin,Germany,Europe,Central Europe,13.503333,52.366667,58
+CDG,Charles de Gaulle Airport,Paris,France,Europe,Western Europe,2.547778,49.009722,49
+CPH,Airport Copenhagen,Copenhagen,Denmark,Europe,Northern Europe,12.650278,55.620278,52
+AMS,Amsterdam Airport Schiphol,Amsterdam,Netherlands,Europe,Western Europe,4.764167,52.308056,55
+CMN,Mohammed V International,Casablanca,Morocco,Africa,Northern Africa,-7.59,33.3675,58
+BER,Berlin Brandenburg,Berlin,Germany,Europe,Central Europe,13.503333,52.366667,59
 AMM,Queen Alia International,Amman,Jordan,Asia,Western Asia,35.993333,31.7225,59
-BUD,Budapest Ferenc Liszt International,Budapest,Hungary,Europe,Central Europe,19.255556,47.436944,61
-FRA,Frankfurt International Airport,Frankfurt,Germany,Europe,Central Europe,8.570556,50.033056,61
-TIA,Tirana International Airport Nënë Tereza,Tirana,Albania,Europe,Southern Europe,19.720833,41.415,63
-NBO,Jomo Kenyatta International,Nairobi,Kenya,Africa,Eastern Africa,36.927778,-1.319167,64
-VIE,Vienna International Airport,Vienna,Austria,Europe,Central Europe,16.578056,48.110278,65
+TIA,Tirana International Airport Nënë Tereza,Tirana,Albania,Europe,Southern Europe,19.720833,41.415,61
+NBO,Jomo Kenyatta International,Nairobi,Kenya,Africa,Eastern Africa,36.927778,-1.319167,62
+BUD,Budapest Ferenc Liszt International,Budapest,Hungary,Europe,Central Europe,19.255556,47.436944,63
+VIE,Vienna International Airport,Vienna,Austria,Europe,Central Europe,16.578056,48.110278,64
+FRA,Frankfurt International Airport,Frankfurt,Germany,Europe,Central Europe,8.570556,50.033056,64
+MXP,Milan–Malpensa,Milan,Italy,Europe,Southern Europe,8.723056,45.63,68
 ORY,Paris Orly,Paris,France,Europe,Western Europe,2.379444,48.723333,69
-MXP,Milan–Malpensa,Milan,Italy,Europe,Southern Europe,8.723056,45.63,70
-LHE,Allama Iqbal International,Lahore,Pakistan,Asia,Southern Asia,74.403611,31.521667,73
-WAW,Warsaw Chopin,Warsaw,Poland,Europe,Central Europe,20.967222,52.165833,74
+LHE,Allama Iqbal International,Lahore,Pakistan,Asia,Southern Asia,74.403611,31.521667,71
+WAW,Warsaw Chopin,Warsaw,Poland,Europe,Central Europe,20.967222,52.165833,73
 STN,London Stansted,London,United Kingdom,Europe,Northern Europe,0.235,51.885,75
-LGW,Gatwick,London,United Kingdom,Europe,Northern Europe,-0.190278,51.148056,75
-KWI,Kuwait International,Kuwait City,Kuwait,Asia,Western Asia,47.968889,29.226667,78
-ARN,Stockholm Arlanda,Stockholm,Sweden,Europe,Northern Europe,17.918611,59.651944,79
-RUH,King Khalid International,Riyadh,Saudi Arabia,Asia,Western Asia,46.698889,24.957778,80
+KWI,Kuwait International,Kuwait City,Kuwait,Asia,Western Asia,47.968889,29.226667,75
+LGW,Gatwick,London,United Kingdom,Europe,Northern Europe,-0.190278,51.148056,76
+RUH,King Khalid International,Riyadh,Saudi Arabia,Asia,Western Asia,46.698889,24.957778,79
 DOH,Hamad International,Doha,Qatar,Asia,Western Asia,51.608333,25.274444,80
-PRG,Václav Havel Airport Prague,Prague,Czechia,Europe,Central Europe,14.26,50.100833,84
-AMD,Sardar Vallabhbhai Patel International,Ahmedabad,India,Asia,Southern Asia,72.634722,23.077222,84
-MED,Prince Mohammad bin Abdulaziz,Medina,Saudi Arabia,Asia,Western Asia,39.705,24.553333,85
-KEF,Keflavík International,Reykjavik,Iceland,Europe,Northern Europe,-22.605556,63.985,87
-OTP,Henri Coandă International,Bucharest,Romania,Europe,Eastern Europe,26.102222,44.572222,89
-AUH,Zayed International Airport,Abu Dhabi,United Arab Emirates,Asia,Western Asia,54.651111,24.433056,89
-ZRH,Zürich Airport,Zürich,Switzerland,Europe,Central Europe,8.549167,47.464722,91
-HEL,Helsinki,Helsinki,Finland,Europe,Northern Europe,24.963333,60.317222,93
-KHI,Jinnah International,Karachi,Pakistan,Asia,Southern Asia,67.160833,24.906667,93
-DMM,King Fahd International,Dammam,Saudi Arabia,Asia,Western Asia,49.797778,26.471111,94
+ARN,Stockholm Arlanda,Stockholm,Sweden,Europe,Northern Europe,17.918611,59.651944,81
+PRG,Václav Havel Airport Prague,Prague,Czechia,Europe,Central Europe,14.26,50.100833,83
+AMD,Sardar Vallabhbhai Patel International,Ahmedabad,India,Asia,Southern Asia,72.634722,23.077222,83
+MED,Prince Mohammad bin Abdulaziz,Medina,Saudi Arabia,Asia,Western Asia,39.705,24.553333,84
+OTP,Henri Coandă International,Bucharest,Romania,Europe,Eastern Europe,26.102222,44.572222,86
+AUH,Zayed International Airport,Abu Dhabi,United Arab Emirates,Asia,Western Asia,54.651111,24.433056,87
+ZRH,Zürich Airport,Zürich,Switzerland,Europe,Central Europe,8.549167,47.464722,89
+KEF,Keflavík International,Reykjavik,Iceland,Europe,Northern Europe,-22.605556,63.985,90
+DMM,King Fahd International,Dammam,Saudi Arabia,Asia,Western Asia,49.797778,26.471111,90
+KHI,Jinnah International,Karachi,Pakistan,Asia,Southern Asia,67.160833,24.906667,92
+HEL,Helsinki,Helsinki,Finland,Europe,Northern Europe,24.963333,60.317222,94
 MAN,Manchester,Manchester,United Kingdom,Europe,Northern Europe,-2.275,53.353611,95
-ISB,Islamabad International Airport,Islamabad,Pakistan,Asia,Southern Asia,72.826754,33.55126,95
-MUC,Munich,Munich,Germany,Europe,Central Europe,11.786111,48.353889,96
-MLA,Malta International,Malta,Malta,Europe,Southern Europe,14.4775,35.8575,97
+LOS,Murtala Muhammed International,Lagos,Nigeria,Africa,Western Africa,3.321111,6.5775,95
+MLA,Malta International,Malta,Malta,Europe,Southern Europe,14.4775,35.8575,96
+ISB,Islamabad International Airport,Islamabad,Pakistan,Asia,Southern Asia,72.826754,33.55126,96
+MUC,Munich,Munich,Germany,Europe,Central Europe,11.786111,48.353889,97
 AGP,Málaga,Málaga,Spain,Europe,Southern Europe,-4.499167,36.675,98
-LOS,Murtala Muhammed International,Lagos,Nigeria,Africa,Western Africa,3.321111,6.5775,98
-RAK,Marrakesh Menara,Marrakesh,Morocco,Africa,Northern Africa,-8.036389,31.606944,101
-TBS,Tbilisi International,Tbilisi,Georgia,Asia,Western Asia,44.954722,41.669167,104
-OSL,"Oslo Airport, Gardermoen",Oslo,Norway,Europe,Northern Europe,11.100278,60.193889,106
-BEY,Beirut–Rafic Hariri International,Beirut,Lebanon,Asia,Western Asia,35.488333,33.820833,111
-BRU,Brussels,Brussels,Belgium,Europe,Western Europe,4.484444,50.901389,114
-OPO,Porto,Porto,Portugal,Europe,Southern Europe,-8.678056,41.235556,115
-TAS,Tashkent International,Tashkent,Uzbekistan,Asia,Central Asia,69.281111,41.257778,117
-DUS,Düsseldorf International Airport,Düsseldorf,Germany,Europe,Central Europe,6.766667,51.289444,118
+RAK,Marrakesh Menara,Marrakesh,Morocco,Africa,Northern Africa,-8.036389,31.606944,99
+TBS,Tbilisi International,Tbilisi,Georgia,Asia,Western Asia,44.954722,41.669167,102
+OSL,"Oslo Airport, Gardermoen",Oslo,Norway,Europe,Northern Europe,11.100278,60.193889,108
+BRU,Brussels,Brussels,Belgium,Europe,Western Europe,4.484444,50.901389,113
+BEY,Beirut–Rafic Hariri International,Beirut,Lebanon,Asia,Western Asia,35.488333,33.820833,114
+DUS,Düsseldorf International Airport,Düsseldorf,Germany,Europe,Central Europe,6.766667,51.289444,115
+OPO,Porto,Porto,Portugal,Europe,Southern Europe,-8.678056,41.235556,116
+TAS,Tashkent International,Tashkent,Uzbekistan,Asia,Central Asia,69.281111,41.257778,118
 DAM,Damascus International,Damascus,Syria,Asia,Southern Asia,36.514167,33.410556,119
-EDI,Edinburgh Airport,Edinburgh,United Kingdom,Europe,Northern Europe,-3.3725,55.95,121
+KRK,John Paul II International Airport Kraków–Balice,Kraków,Poland,Europe,Central Europe,19.784722,50.077778,121
 MCT,Muscat International,Muscat,Oman,Asia,Western Asia,58.281667,23.592778,121
-KRK,John Paul II International Airport Kraków–Balice,Kraków,Poland,Europe,Central Europe,19.784722,50.077778,122
+EDI,Edinburgh Airport,Edinburgh,United Kingdom,Europe,Northern Europe,-3.3725,55.95,123
+EVN,Zvartnots International,Yerevan,Armenia,Asia,Western Asia,44.395833,40.147222,123
 RMO,Chișinău International,Chișinău,Moldova,Europe,Eastern Europe,28.9349,46.9352,124
-EVN,Zvartnots International,Yerevan,Armenia,Asia,Western Asia,44.395833,40.147222,126
-SVQ,Seville,Seville,Spain,Europe,Southern Europe,-5.893056,37.418056,126
-GVA,Geneva,Geneva,Switzerland,Europe,Central Europe,6.108889,46.238056,127
-VCE,Venice Marco Polo,Venice,Italy,Europe,Southern Europe,12.351944,45.505278,129
+GVA,Geneva,Geneva,Switzerland,Europe,Central Europe,6.108889,46.238056,125
+SVQ,Seville,Seville,Spain,Europe,Southern Europe,-5.893056,37.418056,127
+TUN,Tunis–Carthage International,Tunis,Tunisia,Africa,Northern Africa,10.227222,36.851111,128
 SOF,Sofia,Sofia,Bulgaria,Europe,Eastern Europe,23.406111,42.695278,129
-BEG,Belgrade Nikola Tesla,Belgrade,Serbia,Europe,Southern Europe,20.309167,44.818333,131
-TUN,Tunis–Carthage International,Tunis,Tunisia,Africa,Northern Africa,10.227222,36.851111,131
+VCE,Venice Marco Polo,Venice,Italy,Europe,Southern Europe,12.351944,45.505278,131
 NAP,Naples International,Naples,Italy,Europe,Southern Europe,14.290833,40.884444,132
-LTN,Luton,London,United Kingdom,Europe,Northern Europe,-0.368333,51.874722,132
-GYD,Heydar Aliyev International,Baku,Azerbaijan,Asia,Western Asia,50.046667,40.4675,133
+BEG,Belgrade Nikola Tesla,Belgrade,Serbia,Europe,Southern Europe,20.309167,44.818333,133
 BGW,Baghdad International,Baghdad,Iraq,Asia,Western Asia,44.234444,33.2625,134
-RIX,Riga International,Riga,Latvia,Europe,Northern Europe,23.971111,56.923611,142
-SHJ,Sharjah International,Dubai,United Arab Emirates,Asia,Western Asia,55.517222,25.328611,143
+LTN,Luton,London,United Kingdom,Europe,Northern Europe,-0.368333,51.874722,137
+GYD,Heydar Aliyev International,Baku,Azerbaijan,Asia,Western Asia,50.046667,40.4675,138
+SHJ,Sharjah International,Dubai,United Arab Emirates,Asia,Western Asia,55.517222,25.328611,141
+RIX,Riga International,Riga,Latvia,Europe,Northern Europe,23.971111,56.923611,144
 VNO,Vilnius,Vilnius,Lithuania,Europe,Northern Europe,25.285833,54.634167,145
-ALC,Alicante–Elche,Alicante,Spain,Europe,Southern Europe,-0.558056,38.282222,146
-BGY,Milan Bergamo International Airport,Milan,Italy,Europe,Southern Europe,9.700278,45.668889,148
-ADD,Addis Ababa Bole International,Addis Ababa,Ethiopia,Africa,Eastern Africa,38.799444,8.977778,150
-BVA,Beauvais–Tillé,Paris,France,Europe,Western Europe,2.112778,49.454444,151
-HAM,Hamburg,Hamburg,Germany,Europe,Central Europe,9.988333,53.630278,153
-CRL,Brussels South Charleroi,Brussels,Belgium,Europe,Western Europe,4.453889,50.459167,154
-WMI,Warsaw Modlin,Warsaw,Poland,Europe,Central Europe,20.651667,52.451111,155
+ADD,Addis Ababa Bole International,Addis Ababa,Ethiopia,Africa,Eastern Africa,38.799444,8.977778,147
+BGY,Milan Bergamo International Airport,Milan,Italy,Europe,Southern Europe,9.700278,45.668889,149
+CRL,Brussels South Charleroi,Brussels,Belgium,Europe,Western Europe,4.453889,50.459167,150
+HAM,Hamburg,Hamburg,Germany,Europe,Central Europe,9.988333,53.630278,151
+ALC,Alicante–Elche,Alicante,Spain,Europe,Southern Europe,-0.558056,38.282222,152
+PMI,Palma de Mallorca,"Palma, Majorca",Spain,Europe,Southern Europe,2.738889,39.551667,154
+BVA,Beauvais–Tillé,Paris,France,Europe,Western Europe,2.112778,49.454444,155
 SSH,Sharm el-Sheikh International,Sharm El Sheikh,Egypt,Africa,Northern Africa,34.395,27.977222,156
 BAH,Bahrain International,Manama,Bahrain,Asia,Western Asia,50.633611,26.270833,156
-PMI,Palma de Mallorca,"Palma, Majorca",Spain,Europe,Southern Europe,2.738889,39.551667,158
-ACC,Kotoka International,Accra,Ghana,Africa,Western Africa,-0.166667,5.605278,159
-VLC,Valencia,Valencia,Spain,Europe,Southern Europe,-0.481667,39.489444,160
-ABV,Nnamdi Azikiwe International,Abuja,Nigeria,Africa,Western Africa,7.263056,9.006667,162
-LCA,Larnaca International,Larnaca,Cyprus,Europe,Southern Europe,33.624722,34.875,170
-AYT,Antalya,Antalya,Turkey,Asia,Western Asia,30.800556,36.898611,174
-PRN,Pristina International,Pristina,Kosovo,Europe,Southern Europe,21.035833,42.572778,175
-HRG,Hurghada International,Hurghada,Egypt,Africa,Northern Africa,33.801389,27.178611,177
-CTA,Catania–Fontanarossa,Catania,Italy,Europe,Southern Europe,15.063889,37.466667,178
-EBB,Entebbe International,Entebbe,Uganda,Africa,Eastern Africa,32.443611,0.0425,179
-ALA,Almaty International,Almaty,Kazakhstan,Asia,Central Asia,77.042222,43.353333,181
-TOS,"Tromsø Airport, Langnes",Tromsø,Norway,Europe,Northern Europe,18.918889,69.683333,182
-FLR,Florence,Florence,Italy,Europe,Southern Europe,11.202778,43.808611,183
-KBL,Hamid Karzai International,Kabul,Afghanistan,Asia,Southern Asia,69.2125,34.565833,184
-ZAG,Zagreb,Zagreb,Croatia,Europe,Southern Europe,16.068889,45.743056,185
+ACC,Kotoka International,Accra,Ghana,Africa,Western Africa,-0.166667,5.605278,157
+WMI,Warsaw Modlin,Warsaw,Poland,Europe,Central Europe,20.651667,52.451111,159
+ABV,Nnamdi Azikiwe International,Abuja,Nigeria,Africa,Western Africa,7.263056,9.006667,163
+LCA,Larnaca International,Larnaca,Cyprus,Europe,Southern Europe,33.624722,34.875,164
+VLC,Valencia,Valencia,Spain,Europe,Southern Europe,-0.481667,39.489444,170
+PRN,Pristina International,Pristina,Kosovo,Europe,Southern Europe,21.035833,42.572778,174
+CTA,Catania–Fontanarossa,Catania,Italy,Europe,Southern Europe,15.063889,37.466667,175
+ALA,Almaty International,Almaty,Kazakhstan,Asia,Central Asia,77.042222,43.353333,176
+EBB,Entebbe International,Entebbe,Uganda,Africa,Eastern Africa,32.443611,0.0425,176
+AYT,Antalya,Antalya,Turkey,Asia,Western Asia,30.800556,36.898611,177
+HRG,Hurghada International,Hurghada,Egypt,Africa,Northern Africa,33.801389,27.178611,179
+ALG,Houari Boumediene,Algiers,Algeria,Africa,Northern Africa,3.214722,36.694167,183
+TOS,"Tromsø Airport, Langnes",Tromsø,Norway,Europe,Northern Europe,18.918889,69.683333,183
+FLR,Florence,Florence,Italy,Europe,Southern Europe,11.202778,43.808611,184
 EBL,Erbil International,Erbil,Iraq,Asia,Western Asia,43.963056,36.237778,186
-CGN,Cologne Bonn Airport,Cologne,Germany,Europe,Central Europe,7.142778,50.865833,187
-ALG,Houari Boumediene,Algiers,Algeria,Africa,Northern Africa,3.214722,36.694167,189
-TFS,Tenerife–South,Tenerife,Spain,Europe,Southern Europe,-16.5725,28.044444,193
+ZAG,Zagreb,Zagreb,Croatia,Europe,Southern Europe,16.068889,45.743056,187
+KBL,Hamid Karzai International,Kabul,Afghanistan,Asia,Southern Asia,69.2125,34.565833,187
+CGN,Cologne Bonn Airport,Cologne,Germany,Europe,Central Europe,7.142778,50.865833,188
+TFS,Tenerife–South,Tenerife,Spain,Europe,Southern Europe,-16.5725,28.044444,190
 NCE,Nice Côte d Azur International,Nice,France,Europe,Western Europe,7.215,43.665278,194
-LPA,Gran Canaria,Las Palmas,Spain,Europe,Southern Europe,-15.386667,27.931944,194
-LYS,Lyon–Saint-Exupéry,Lyon,France,Europe,Western Europe,5.081111,45.725556,195
-PMO,Falcone–Borsellino,Palermo,Italy,Europe,Southern Europe,13.099444,38.181944,197
-DSS,Blaise Diagne International Airport,Dakar,Senegal,Africa,Western Africa,-17.066944,14.671111,201
+LYS,Lyon–Saint-Exupéry,Lyon,France,Europe,Western Europe,5.081111,45.725556,194
+LPA,Gran Canaria,Las Palmas,Spain,Europe,Southern Europe,-15.386667,27.931944,195
+DSS,Blaise Diagne International Airport,Dakar,Senegal,Africa,Western Africa,-17.066944,14.671111,200
+PMO,Falcone–Borsellino,Palermo,Italy,Europe,Southern Europe,13.099444,38.181944,201
 AGA,Agadir–Al Massira,Agadir,Morocco,Africa,Northern Africa,-9.413056,30.325,204
-BTS,Bratislava Airport,Bratislava,Slovakia,Europe,Central Europe,17.212778,48.170278,206
-MRS,Marseille Provence,Marseille,France,Europe,Western Europe,5.215,43.436667,206
+SPX,Sphinx International Airport,Giza,Egypt,Africa,Northern Africa,30.894444,30.109722,205
 TLL,Tallinn,Tallinn,Estonia,Europe,Northern Europe,24.8325,59.413333,207
-SPX,Sphinx International Airport,Giza,Egypt,Africa,Northern Africa,30.894444,30.109722,208
-BHX,Birmingham,Birmingham,United Kingdom,Europe,Northern Europe,-1.747778,52.453611,209
-FNC,Cristiano Ronaldo International,Funchal,Portugal,Europe,Southern Europe,-16.778056,32.694167,213
-SKG,Thessaloniki International Airport Macedonia,Thessaloniki,Greece,Europe,Southern Europe,22.970833,40.519722,215
-FAO,Faro,Faro,Portugal,Europe,Southern Europe,-7.965833,37.014444,216
-ATQ,Sri Guru Ram Dass Jee International,Amritsar,India,Asia,Southern Asia,74.797222,31.709722,218
+MRS,Marseille Provence,Marseille,France,Europe,Western Europe,5.215,43.436667,211
+BTS,Bratislava Airport,Bratislava,Slovakia,Europe,Central Europe,17.212778,48.170278,214
+BHX,Birmingham,Birmingham,United Kingdom,Europe,Northern Europe,-1.747778,52.453611,216
+FNC,Cristiano Ronaldo International,Funchal,Portugal,Europe,Southern Europe,-16.778056,32.694167,216
+SKG,Thessaloniki International Airport Macedonia,Thessaloniki,Greece,Europe,Southern Europe,22.970833,40.519722,218
 ADB,Adnan Menderes,İzmir,Turkey,Asia,Western Asia,27.156944,38.2925,219
-GDN,Gdańsk Lech Wałęsa,Gdańsk,Poland,Europe,Central Europe,18.466111,54.3775,221
-RVN,Rovaniemi,Rovaniemi,Finland,Europe,Northern Europe,25.830278,66.564722,223
-TNG,Tangier Ibn Battouta,Tangier,Morocco,Africa,Northern Africa,-5.916944,35.726944,225
-BSZ,Manas International Airport,Bishkek,Kyrgyzstan,Asia,Central Asia,74.4775,43.061389,226
-SKP,Skopje Alexander the Great,Skopje,Republic of North Macedonia,Europe,Southern Europe,21.621389,41.961667,227
-BLQ,Bologna Guglielmo Marconi,Bologna,Italy,Europe,Southern Europe,11.296944,44.530833,228
-ESB,Esenboğa International,Ankara,Turkey,Asia,Western Asia,32.995,40.128056,228
-STR,Stuttgart,Stuttgart,Germany,Europe,Central Europe,9.221944,48.69,229
-CIA,Ciampino–G. B. Pastine International,Rome,Italy,Europe,Southern Europe,12.595,41.798889,229
-BIO,Bilbao,Bilbao,Spain,Europe,Southern Europe,-2.910556,43.301111,231
-BRI,Bari Karol Wojtyła,Bari,Italy,Europe,Southern Europe,16.765,41.138056,235
-RBA,Rabat–Salé,Rabat,Morocco,Africa,Northern Africa,-6.751389,34.051389,236
-PSA,Pisa International,Pisa,Italy,Europe,Southern Europe,10.395556,43.682778,237
-ALP,Aleppo International Airport,Aleppo,Syria,Asia,Southern Asia,37.2244,36.180698,241
-SJJ,Sarajevo International,Sarajevo,Bosnia & Herzegovina,Europe,Southern Europe,18.331389,43.824722,242
-ALY,Alexandria International Airport,Alexandria,Egypt,Africa,Northern Africa,29.69561,30.918379,243
-GOT,Göteborg Landvetter,Gothenburg,Sweden,Europe,Northern Europe,12.279722,57.662778,244
-KGL,Kigali International,Kigali,Rwanda,Africa,Eastern Africa,30.139444,-1.968611,245
-TFN,Tenerife-North,Tenerife,Spain,Europe,Southern Europe,-16.341667,28.482778,248
+FAO,Faro,Faro,Portugal,Europe,Southern Europe,-7.965833,37.014444,220
+ATQ,Sri Guru Ram Dass Jee International,Amritsar,India,Asia,Southern Asia,74.797222,31.709722,220
+RVN,Rovaniemi,Rovaniemi,Finland,Europe,Northern Europe,25.830278,66.564722,222
+BLQ,Bologna Guglielmo Marconi,Bologna,Italy,Europe,Southern Europe,11.296944,44.530833,226
+BSZ,Manas International Airport,Bishkek,Kyrgyzstan,Asia,Central Asia,74.4775,43.061389,227
+STR,Stuttgart,Stuttgart,Germany,Europe,Central Europe,9.221944,48.69,228
+TNG,Tangier Ibn Battouta,Tangier,Morocco,Africa,Northern Africa,-5.916944,35.726944,228
+SKP,Skopje Alexander the Great,Skopje,Republic of North Macedonia,Europe,Southern Europe,21.621389,41.961667,229
+GDN,Gdańsk Lech Wałęsa,Gdańsk,Poland,Europe,Central Europe,18.466111,54.3775,229
+CIA,Ciampino–G. B. Pastine International,Rome,Italy,Europe,Southern Europe,12.595,41.798889,230
+BRI,Bari Karol Wojtyła,Bari,Italy,Europe,Southern Europe,16.765,41.138056,234
+BIO,Bilbao,Bilbao,Spain,Europe,Southern Europe,-2.910556,43.301111,235
+ALP,Aleppo International Airport,Aleppo,Syria,Asia,Southern Asia,37.2244,36.180698,236
+ESB,Esenboğa International,Ankara,Turkey,Asia,Western Asia,32.995,40.128056,237
+ALY,Alexandria International Airport,Alexandria,Egypt,Africa,Northern Africa,29.69561,30.918379,239
+RBA,Rabat–Salé,Rabat,Morocco,Africa,Northern Africa,-6.751389,34.051389,242
+KGL,Kigali International,Kigali,Rwanda,Africa,Eastern Africa,30.139444,-1.968611,243
+PSA,Pisa International,Pisa,Italy,Europe,Southern Europe,10.395556,43.682778,244
+LXR,Luxor International,Luxor,Egypt,Africa,Northern Africa,32.706667,25.671111,245
+SJJ,Sarajevo International,Sarajevo,Bosnia & Herzegovina,Europe,Southern Europe,18.331389,43.824722,246
 BJL,Banjul International,Banjul,Gambia,Africa,Western Africa,-16.652222,13.338056,248
-BSL,EuroAirport Basel Mulhouse Freiburg,Basel,Switzerland,Europe,Central Europe,7.521667,47.601111,250
-HHN,Frankfurt–Hahn,Frankfurt,Germany,Europe,Central Europe,7.263889,49.948611,251
-LXR,Luxor International,Luxor,Egypt,Africa,Northern Africa,32.706667,25.671111,251
-LKO,Chaudhary Charan Singh International,Lucknow,India,Asia,Southern Asia,80.889444,26.760556,255
-TRN,Turin,Turin,Italy,Europe,Southern Europe,7.649444,45.2025,257
-IBZ,Ibiza,Ibiza,Spain,Europe,Southern Europe,1.373056,38.872778,257
-JAI,Jaipur International,Jaipur,India,Asia,Southern Asia,75.812222,26.824167,258
-TLS,Toulouse–Blagnac,Toulouse,France,Europe,Western Europe,1.367778,43.635,260
-GLA,Glasgow,Glasgow,United Kingdom,Europe,Northern Europe,-4.433333,55.871944,261
-LUX,Luxembourg,Luxembourg,Luxembourg,Europe,Western Europe,6.204444,49.623333,262
-DBV,Dubrovnik,Dubrovnik,Croatia,Europe,Southern Europe,18.268333,42.561389,264
-AHB,Abha Regional,Abha,Saudi Arabia,Asia,Western Asia,42.656667,18.240278,264
-ABJ,Port Bouet,Abidjan,Côte d’Ivoire,Africa,Western Africa,-3.926389,5.261389,265
-TGD,Podgorica,Podgorica,Montenegro,Europe,Southern Europe,19.251944,42.359444,267
-MUX,Multan International,Multan,Pakistan,Asia,Southern Asia,71.419167,30.203333,268
-DLA,Douala International,Douala,Cameroon,Africa,Central Africa,9.719444,4.006111,268
-CKY,Conakry International,Conakry,Guinea,Africa,Western Africa,-13.611944,9.576944,269
+TFN,Tenerife-North,Tenerife,Spain,Europe,Southern Europe,-16.341667,28.482778,249
+LKO,Chaudhary Charan Singh International,Lucknow,India,Asia,Southern Asia,80.889444,26.760556,252
+BSL,EuroAirport Basel Mulhouse Freiburg,Basel,Switzerland,Europe,Central Europe,7.521667,47.601111,254
+HHN,Frankfurt–Hahn,Frankfurt,Germany,Europe,Central Europe,7.263889,49.948611,254
+TRN,Turin,Turin,Italy,Europe,Southern Europe,7.649444,45.2025,255
+GOT,Göteborg Landvetter,Gothenburg,Sweden,Europe,Northern Europe,12.279722,57.662778,255
+JAI,Jaipur International,Jaipur,India,Asia,Southern Asia,75.812222,26.824167,256
+DBV,Dubrovnik,Dubrovnik,Croatia,Europe,Southern Europe,18.268333,42.561389,258
+TGD,Podgorica,Podgorica,Montenegro,Europe,Southern Europe,19.251944,42.359444,259
+AHB,Abha Regional,Abha,Saudi Arabia,Asia,Western Asia,42.656667,18.240278,261
+JTR,Santorini (Thira) National,Santorini,Greece,Europe,Southern Europe,25.479444,36.399167,262
+DLA,Douala International,Douala,Cameroon,Africa,Central Africa,9.719444,4.006111,263
+MUX,Multan International,Multan,Pakistan,Asia,Southern Asia,71.419167,30.203333,264
+GLA,Glasgow,Glasgow,United Kingdom,Europe,Northern Europe,-4.433333,55.871944,265
+LUX,Luxembourg,Luxembourg,Luxembourg,Europe,Western Europe,6.204444,49.623333,267
+TLS,Toulouse–Blagnac,Toulouse,France,Europe,Western Europe,1.367778,43.635,267
+HER,Heraklion International,Heraklion,Greece,Europe,Southern Europe,25.180278,35.339722,268
+ABJ,Port Bouet,Abidjan,Côte d’Ivoire,Africa,Western Africa,-3.926389,5.261389,268
+CHQ,Chania International,Chania,Greece,Europe,Southern Europe,24.149722,35.531667,270
+CKY,Conakry International,Conakry,Guinea,Africa,Western Africa,-13.611944,9.576944,270
 LIN,Linate,Milan,Italy,Europe,Southern Europe,9.278333,45.449444,271
-JTR,Santorini (Thira) National,Santorini,Greece,Europe,Southern Europe,25.479444,36.399167,272
-HER,Heraklion International,Heraklion,Greece,Europe,Southern Europe,25.180278,35.339722,273
-TRF,"Sandefjord Airport, Torp",Oslo,Norway,Europe,Northern Europe,10.258611,59.186667,273
-SPU,Split,Split,Croatia,Europe,Southern Europe,16.298056,43.538889,275
-KUT,David the Builder Kutaisi International,Kutaisi,Georgia,Asia,Western Asia,42.4825,42.176667,275
-PNQ,Pune,Pune,India,Asia,Southern Asia,73.919722,18.582222,276
-ELQ,Prince Nayef bin Abdulaziz Regional,Al-Qassim Region,Saudi Arabia,Asia,Western Asia,43.773889,26.302778,278
+IBZ,Ibiza,Ibiza,Spain,Europe,Southern Europe,1.373056,38.872778,274
+BKO,Bamako–Sénou International,Bamako,Mali,Africa,Western Africa,-7.95,12.533611,276
+BDQ,Vadodara,Vadodara,India,Asia,Southern Asia,73.226389,22.336111,278
+KUT,David the Builder Kutaisi International,Kutaisi,Georgia,Asia,Western Asia,42.4825,42.176667,279
+PNQ,Pune,Pune,India,Asia,Southern Asia,73.919722,18.582222,279
 NUE,Nuremberg,Nuremberg,Germany,Europe,Central Europe,11.066944,49.498611,281
-CHQ,Chania International,Chania,Greece,Europe,Southern Europe,24.149722,35.531667,281
-EIN,Eindhoven,Eindhoven,Netherlands,Europe,Western Europe,5.374444,51.45,283
-BKO,Bamako–Sénou International,Bamako,Mali,Africa,Western Africa,-7.95,12.533611,284
-KRT,Khartoum International,Khartoum,Sudan,Africa,Northern Africa,32.553056,15.589444,286
-BDQ,Vadodara,Vadodara,India,Asia,Southern Asia,73.226389,22.336111,287
-WRO,Copernicus Airport Wrocław,Wrocław,Poland,Europe,Central Europe,16.885833,51.102778,290
-ACE,Lanzarote,Lanzarote,Spain,Europe,Southern Europe,-13.605278,28.945556,292
-RAI,Nelson Mandela International,Praia,Cape Verde,Africa,Western Africa,-23.484722,14.941389,294
-CLJ,Cluj International,Cluj-Napoca,Romania,Europe,Eastern Europe,23.686111,46.785278,295
-NQZ,Nursultan Nazarbayev International Airport,Astana,Kazakhstan,Asia,Central Asia,71.466944,51.023056,295
-SZG,Salzburg,Salzburg,Austria,Europe,Central Europe,13.004444,47.793333,297
-ADJ,Amman-Marka International Airport,Amman,Jordan,Asia,Western Asia,35.9916,31.9727,297
-SKT,Sialkot International,Sialkot,Pakistan,Asia,Southern Asia,74.363889,32.535278,298
-BRS,Bristol,Bristol,United Kingdom,Europe,Northern Europe,-2.718889,51.3825,300
-PFO,Paphos International,Paphos,Cyprus,Europe,Southern Europe,32.485833,34.718056,303
-TSF,Treviso,Venice,Italy,Europe,Southern Europe,12.197778,45.650833,304
-OLB,Olbia Costa Smeralda,Olbia,Italy,Europe,Southern Europe,9.517778,40.898611,306
-BGO,"Bergen Airport, Flesland",Bergen,Norway,Europe,Northern Europe,5.218056,60.293333,307
-SID,Amílcar Cabral International,Sal,Cape Verde,Africa,Western Africa,-22.949444,16.741389,312
-FEZ,Fès–Saïs,Fes,Morocco,Africa,Northern Africa,-4.978056,33.927222,316
-ECN,Ercan International,Northern Cyprus,Unknown Region,Asia,Western Asia,33.488333,35.159722,318
-SNN,Shannon,"Shannon, County Clare",Ireland,Europe,Northern Europe,-8.924722,52.701944,319
-NKC,Nouakchott International,Nouakchott,Mauritania,Africa,Western Africa,-15.948056,18.097778,320
+EIN,Eindhoven,Eindhoven,Netherlands,Europe,Western Europe,5.374444,51.45,284
+ELQ,Prince Nayef bin Abdulaziz Regional,Al-Qassim Region,Saudi Arabia,Asia,Western Asia,43.773889,26.302778,284
+SPU,Split,Split,Croatia,Europe,Southern Europe,16.298056,43.538889,286
+TRF,"Sandefjord Airport, Torp",Oslo,Norway,Europe,Northern Europe,10.258611,59.186667,288
+WRO,Copernicus Airport Wrocław,Wrocław,Poland,Europe,Central Europe,16.885833,51.102778,291
+RAI,Nelson Mandela International,Praia,Cape Verde,Africa,Western Africa,-23.484722,14.941389,291
+NQZ,Nursultan Nazarbayev International Airport,Astana,Kazakhstan,Asia,Central Asia,71.466944,51.023056,292
+ADJ,Amman-Marka International Airport,Amman,Jordan,Asia,Western Asia,35.9916,31.9727,295
+BRS,Bristol,Bristol,United Kingdom,Europe,Northern Europe,-2.718889,51.3825,297
+SZG,Salzburg,Salzburg,Austria,Europe,Central Europe,13.004444,47.793333,299
+KRT,Khartoum International,Khartoum,Sudan,Africa,Northern Africa,32.553056,15.589444,303
+ACE,Lanzarote,Lanzarote,Spain,Europe,Southern Europe,-13.605278,28.945556,307
+SKT,Sialkot International,Sialkot,Pakistan,Asia,Southern Asia,74.363889,32.535278,309
+OLB,Olbia Costa Smeralda,Olbia,Italy,Europe,Southern Europe,9.517778,40.898611,310
+CLJ,Cluj International,Cluj-Napoca,Romania,Europe,Eastern Europe,23.686111,46.785278,313
+TSF,Treviso,Venice,Italy,Europe,Southern Europe,12.197778,45.650833,317
+FEZ,Fès–Saïs,Fes,Morocco,Africa,Northern Africa,-4.978056,33.927222,319
 ROB,Roberts International,Monrovia,Liberia,Africa,Western Africa,-10.362222,6.233889,320
-PDL,João Paulo II,Ponta Delgada,Portugal,Europe,Southern Europe,-25.697778,37.741111,331
-VAR,Varna,Varna,Bulgaria,Europe,Eastern Europe,27.825,43.231944,333
-BUS,Batumi International,Batumi,Georgia,Asia,Western Asia,41.599722,41.610278,338
-RHO,Rhodes International,Rhodes,Greece,Europe,Southern Europe,28.086111,36.405556,339
-HAJ,Hannover,Hanover,Germany,Europe,Central Europe,9.689444,52.460556,341
-BOD,Bordeaux–Mérignac,Bordeaux,France,Europe,Western Europe,-0.715278,44.828611,342
-ASW,Aswan International,Aswan,Egypt,Africa,Northern Africa,32.82,23.964444,343
-FIH,N djili,Kinshasa,Democratic Republic of the Congo,Africa,Central Africa,15.444444,-4.385833,349
-DYU,Dushanbe International,Dushanbe,Tajikistan,Asia,Central Asia,68.825,38.543333,351
-PHC,Port Harcourt International,Port Harcourt,Nigeria,Africa,Western Africa,6.949722,5.015556,352
-MGQ,Aden Adde International,Mogadishu,Somalia,Africa,Eastern Africa,45.305,2.014722,354
-FNA,Lungi International,Freetown,Sierra Leone,Africa,Western Africa,-13.195556,8.616389,358
-STV,Surat,Surat,India,Asia,Southern Asia,72.741667,21.114167,362
-ETM,Ramon Airport,Eilat,Israel,Asia,Western Asia,35.011417,29.723694,365
-OUA,Ouagadougou,Ouagadougou,Burkina Faso,Africa,Western Africa,-1.5125,12.353333,366
-ORN,Oran Es Sénia,Oran,Algeria,Africa,Northern Africa,-0.621111,35.623889,370
-KUN,Kaunas,Kaunas,Lithuania,Europe,Northern Europe,24.084722,54.963889,374
-PEW,Bacha Khan International,Peshawar,Pakistan,Asia,Southern Asia,71.514444,33.993889,375
-QOW,Sam Mbakwe,Owerri,Nigeria,Africa,Western Africa,7.206111,5.426944,378
-SCQ,Santiago de Compostela,Santiago de Compostela,Spain,Europe,Southern Europe,-8.415278,42.896389,379
-JRO,Kilimanjaro International,Mount Kilimanjaro,Tanzania,Africa,Eastern Africa,37.074444,-3.429444,383
-IAS,Iași International,Iași,Romania,Europe,Eastern Europe,27.620556,47.178611,384
-IDR,Devi Ahilya Bai Holkar,Indore,India,Asia,Southern Asia,75.801111,22.721667,385
-GRX,Federico García Lorca,Granada,Spain,Europe,Southern Europe,-3.777222,37.188611,387
-COV,Cukurova International Airport,Mersin,Turkey,Asia,Western Asia,35.0675,36.896944,388
-KIS,Kisumu International,Kisumu,Kenya,Africa,Eastern Africa,34.729722,-0.085556,389
-LCG,A Coruña,A Coruña,Spain,Europe,Southern Europe,-8.377222,43.302222,390
-INN,Innsbruck,Innsbruck,Austria,Europe,Central Europe,11.343889,47.260278,391
-FMM,Memmingen,Memmingen,Germany,Europe,Central Europe,10.2375,47.988056,392
-BBU,Baneasa International Airport,Bucharest,Romania,Europe,Eastern Europe,26.1021,44.503201,399
-NTE,Nantes Atlantique,Nantes,France,Europe,Western Europe,-1.607778,47.156944,401
-POZ,Poznań–Ławica,Poznań,Poland,Europe,Central Europe,16.826389,52.421111,402
-PZU,Port Sudan New International,Port,Sudan,Africa,Northern Africa,37.234167,19.433611,404
-CAG,Cagliari Elmas,Cagliari,Italy,Europe,Southern Europe,9.057778,39.251389,407
-TUU,Tabuk Regional,Tabuk,Saudi Arabia,Asia,Western Asia,36.618889,28.365556,410
-FUE,Fuerteventura,Fuerteventura,Spain,Europe,Southern Europe,-13.863889,28.452778,415
-NCL,Newcastle,Newcastle upon Tyne,United Kingdom,Europe,Northern Europe,-1.691667,55.0375,418
-HMB,Sohag International,Sohag,Egypt,Africa,Northern Africa,31.742778,26.342778,419
-NSI,Yaoundé Nsimalen International,Yaoundé,Cameroon,Africa,Central Africa,11.553333,3.7225,422
-ARK,Arusha,Arusha,Tanzania,Africa,Eastern Africa,36.625,-3.367222,430
-IXC,Chandigarh International,Chandigarh,India,Asia,Southern Asia,76.788611,30.673333,434
-KTW,Katowice International,Katowice,Poland,Europe,Central Europe,19.08,50.474167,439
-ISU,Sulaimaniyah International,Sulaymaniyah,Iraq,Asia,Western Asia,45.315833,35.5625,440
-TIV,Tivat,Tivat,Montenegro,Europe,Southern Europe,18.723333,42.404722,443
-UDR,Maharana Pratap,Udaipur,India,Asia,Southern Asia,73.896111,24.617778,453
-SLL,Salalah,Salalah,Oman,Asia,Western Asia,54.091389,17.038611,455
-DTM,Dortmund,Dortmund,Germany,Europe,Central Europe,7.612222,51.518333,456
-NRN,Weeze,Düsseldorf,Germany,Europe,Central Europe,6.142222,51.6025,458
-BRE,Bremen,Bremen,Germany,Europe,Central Europe,8.786667,53.0475,459
-TIF,Ta if Regional,Ta if,Saudi Arabia,Asia,Western Asia,40.544444,21.483333,465
-JMK,Mykonos Island National,Mykonos,Greece,Europe,Southern Europe,25.348056,37.435,466
-TRS,Trieste – Friuli Venezia Giulia,Trieste,Italy,Europe,Southern Europe,13.472222,45.8275,467
-LPL,Liverpool John Lennon,Liverpool,United Kingdom,Europe,Northern Europe,-2.849722,53.333611,468
-FKB,Karlsruhe/Baden-Baden,Karlsruhe,Germany,Europe,Central Europe,8.080556,48.779444,471
-SVG,"Stavanger Airport, Sola",Stavanger,Norway,Europe,Northern Europe,5.637778,58.876667,474
-OVD,Asturias,Asturias,Spain,Europe,Southern Europe,-6.034722,43.563611,476
-YYT,St. John's International,St. John s,Canada,North America,Northern America,-52.751944,47.618611,478
-LJU,Ljubljana Jože Pučnik,Ljubljana,Slovenia,Europe,Southern Europe,14.4575,46.223611,483
-LYP,Faisalabad International,Faisalabad District,Pakistan,Asia,Southern Asia,72.994722,31.365,490
-MIR,Monastir Habib Bourguiba International,Monastir,Tunisia,Africa,Northern Africa,10.754722,35.758056,498
-NDJ,N Djamena International,N Djamena,Chad,Africa,Central Africa,15.033889,12.133611,502
-ORK,Cork,Cork,Ireland,Europe,Northern Europe,-8.491111,51.841389,503
-TSR,Timișoara Traian Vuia International,Timișoara,Romania,Europe,Eastern Europe,21.337778,45.81,508
-DJE,Djerba–Zarzis International,Djerba,Tunisia,Africa,Northern Africa,10.775556,33.875,509
-BFS,Belfast International,Belfast,United Kingdom,Europe,Northern Europe,-6.215833,54.6575,510
-PKR,Pokhara,Pokhara,Nepal,Asia,Southern Asia,83.981389,28.200556,512
-AIP,Adampur,Jalandhar,India,Asia,Southern Asia,75.760556,31.433056,514
-COO,Cadjehoun,Cotonou,Benin,Africa,Western Africa,2.384444,6.357222,519
-SKD,Samarkand International,Samarkand,Uzbekistan,Asia,Central Asia,66.984722,39.700556,523
-BNI,Benin,Benin City,Nigeria,Africa,Western Africa,5.599444,6.316944,524
-SXB,Strasbourg,Strasbourg,France,Europe,Western Europe,7.634444,48.541944,529
-LFW,Lomé–Tokoin International,Lomé,Togo,Africa,Western Africa,1.254444,6.165556,530
-OUD,Angads,Oujda,Morocco,Africa,Northern Africa,-1.923889,34.787222,531
-VIL,Dakhla,Dakhla,Unknown Region,Africa,Northern Africa,-15.931944,23.718333,536
-BZV,Maya-Maya,Brazzaville,Republic of the Congo,Africa,Central Africa,15.253056,-4.251667,542
-KMS,Kumasi,Kumasi,Ghana,Africa,Western Africa,-1.590833,6.714444,545
-LCY,London City,London,United Kingdom,Europe,Northern Europe,0.054167,51.505,548
-MJI,Mitiga International,Tripoli,Libya,Africa,Northern Africa,13.289722,32.893333,552
-GZT,Oğuzeli,Gaziantep,Turkey,Asia,Western Asia,37.478611,36.947222,553
-ATZ,Assiut,Asyut,Egypt,Africa,Northern Africa,31.011944,27.046389,554
-TTU,Sania Ramel,Tétouan,Morocco,Africa,Northern Africa,-5.328056,35.59,562
-XRY,Jerez,Jerez de la Frontera,Spain,Europe,Southern Europe,-6.06,36.744722,563
-EVE,"Harstad/Narvik Airport, Evenes",Narvik,Norway,Europe,Northern Europe,16.678056,68.491389,564
-TRD,"Trondheim Airport, Værnes",Trondheim,Norway,Europe,Northern Europe,10.924167,63.4575,566
-LBV,Libreville International,Libreville,Gabon,Africa,Central Africa,9.412222,0.458611,570
-CFU,Corfu International,Corfu,Greece,Europe,Southern Europe,19.911667,39.601944,574
-KAN,Mallam Aminu Kano International,Kano,Nigeria,Africa,Western Africa,8.524722,12.0475,577
-VRN,Verona Villafranca,Verona,Italy,Europe,Southern Europe,10.888056,45.396389,580
-ASR,Erkilet International,Kayseri,Turkey,Asia,Western Asia,35.495556,38.770278,585
-WIL,Wilson,Nairobi,Kenya,Africa,Eastern Africa,36.814722,-1.321667,586
-LBA,Leeds Bradford,Leeds,United Kingdom,Europe,Northern Europe,-1.660556,53.865833,588
-JUB,Juba International,Juba,South Sudan,Africa,Eastern Africa,31.601111,4.871944,590
-SXR,Srinagar International,Srinagar,India,Asia,Southern Asia,74.774167,33.987222,594
-BJM,Bujumbura International,Bujumbura,Burundi,Africa,Eastern Africa,29.318611,-3.323889,596
-GOP,Mahayogi Gorakhnath,Gorakhpur,India,Asia,Southern Asia,83.45,26.741111,602
-DLM,Dalaman,Dalaman,Turkey,Asia,Western Asia,28.7925,36.713056,605
-LAU,Manda,Lamu,Kenya,Africa,Eastern Africa,40.913056,-2.2525,608
-DHM,Dharamsala airport,Dharamshala,India,Asia,Southern Asia,76.260556,32.165278,610
-HGA,Hargeisa,Hargeisa,Somalia,Africa,Eastern Africa,44.083889,9.513889,611
-NIM,Diori Hamani International,Niamey,Niger,Africa,Western Africa,2.176667,13.481111,612
-SUF,Lamezia Terme International,Lamezia Terme,Italy,Europe,Southern Europe,16.241667,38.908333,617
-AHO,Alghero-Fertilia,Alghero,Italy,Europe,Southern Europe,8.289722,40.630278,623
-HAS,Ha il Regional,Ha il,Saudi Arabia,Asia,Western Asia,41.686389,27.438056,628
-MYD,Malindi,Malindi,Kenya,Africa,Eastern Africa,40.101667,-3.229167,629
-BLL,Billund,Billund,Denmark,Europe,Northern Europe,9.151667,55.740278,632
-EDL,Eldoret International,Eldoret,Kenya,Africa,Eastern Africa,35.238889,0.404722,634
-AAE,Rabah Bitat,Annaba,Algeria,Africa,Northern Africa,7.809167,36.822222,645
-RTM,Rotterdam The Hague,Rotterdam,Netherlands,Europe,Western Europe,4.430833,51.953056,647
-TER,Lajes Field,Terceira Island,Portugal,Europe,Southern Europe,-27.090833,38.761944,648
-KSC,Košice International,Košice,Slovakia,Europe,Central Europe,21.241111,48.663056,655
+PFO,Paphos International,Paphos,Cyprus,Europe,Southern Europe,32.485833,34.718056,326
+FIH,N djili,Kinshasa,Democratic Republic of the Congo,Africa,Central Africa,15.444444,-4.385833,335
+SNN,Shannon,"Shannon, County Clare",Ireland,Europe,Northern Europe,-8.924722,52.701944,337
+ECN,Ercan International,Northern Cyprus,Unknown Region,Asia,Western Asia,33.488333,35.159722,342
+SID,Amílcar Cabral International,Sal,Cape Verde,Africa,Western Africa,-22.949444,16.741389,344
+BOD,Bordeaux–Mérignac,Bordeaux,France,Europe,Western Europe,-0.715278,44.828611,350
+ASW,Aswan International,Aswan,Egypt,Africa,Northern Africa,32.82,23.964444,353
+BGO,"Bergen Airport, Flesland",Bergen,Norway,Europe,Northern Europe,5.218056,60.293333,355
+PDL,João Paulo II,Ponta Delgada,Portugal,Europe,Southern Europe,-25.697778,37.741111,357
+DYU,Dushanbe International,Dushanbe,Tajikistan,Asia,Central Asia,68.825,38.543333,359
+RHO,Rhodes International,Rhodes,Greece,Europe,Southern Europe,28.086111,36.405556,369
+PEW,Bacha Khan International,Peshawar,Pakistan,Asia,Southern Asia,71.514444,33.993889,373
+FNA,Lungi International,Freetown,Sierra Leone,Africa,Western Africa,-13.195556,8.616389,374
+NKC,Nouakchott International,Nouakchott,Mauritania,Africa,Western Africa,-15.948056,18.097778,375
+BUS,Batumi International,Batumi,Georgia,Asia,Western Asia,41.599722,41.610278,376
+VAR,Varna,Varna,Bulgaria,Europe,Eastern Europe,27.825,43.231944,378
+IAS,Iași International,Iași,Romania,Europe,Eastern Europe,27.620556,47.178611,382
+OUA,Ouagadougou,Ouagadougou,Burkina Faso,Africa,Western Africa,-1.5125,12.353333,386
+STV,Surat,Surat,India,Asia,Southern Asia,72.741667,21.114167,387
+GRX,Federico García Lorca,Granada,Spain,Europe,Southern Europe,-3.777222,37.188611,388
+PHC,Port Harcourt International,Port Harcourt,Nigeria,Africa,Western Africa,6.949722,5.015556,389
+ETM,Ramon Airport,Eilat,Israel,Asia,Western Asia,35.011417,29.723694,390
+ORN,Oran Es Sénia,Oran,Algeria,Africa,Northern Africa,-0.621111,35.623889,391
+IDR,Devi Ahilya Bai Holkar,Indore,India,Asia,Southern Asia,75.801111,22.721667,395
+MGQ,Aden Adde International,Mogadishu,Somalia,Africa,Eastern Africa,45.305,2.014722,398
+SCQ,Santiago de Compostela,Santiago de Compostela,Spain,Europe,Southern Europe,-8.415278,42.896389,399
+NTE,Nantes Atlantique,Nantes,France,Europe,Western Europe,-1.607778,47.156944,400
+QOW,Sam Mbakwe,Owerri,Nigeria,Africa,Western Africa,7.206111,5.426944,401
+CAG,Cagliari Elmas,Cagliari,Italy,Europe,Southern Europe,9.057778,39.251389,402
+KIS,Kisumu International,Kisumu,Kenya,Africa,Eastern Africa,34.729722,-0.085556,404
+KUN,Kaunas,Kaunas,Lithuania,Europe,Northern Europe,24.084722,54.963889,407
+FUE,Fuerteventura,Fuerteventura,Spain,Europe,Southern Europe,-13.863889,28.452778,409
+ISU,Sulaimaniyah International,Sulaymaniyah,Iraq,Asia,Western Asia,45.315833,35.5625,414
+LCG,A Coruña,A Coruña,Spain,Europe,Southern Europe,-8.377222,43.302222,416
+INN,Innsbruck,Innsbruck,Austria,Europe,Central Europe,11.343889,47.260278,418
+BRE,Bremen,Bremen,Germany,Europe,Central Europe,8.786667,53.0475,422
+HMB,Sohag International,Sohag,Egypt,Africa,Northern Africa,31.742778,26.342778,424
+HAJ,Hannover,Hanover,Germany,Europe,Central Europe,9.689444,52.460556,427
+PZU,Port Sudan New International,Port,Sudan,Africa,Northern Africa,37.234167,19.433611,429
+TUU,Tabuk Regional,Tabuk,Saudi Arabia,Asia,Western Asia,36.618889,28.365556,430
+NCL,Newcastle,Newcastle upon Tyne,United Kingdom,Europe,Northern Europe,-1.691667,55.0375,436
+ARK,Arusha,Arusha,Tanzania,Africa,Eastern Africa,36.625,-3.367222,440
+FMM,Memmingen,Memmingen,Germany,Europe,Central Europe,10.2375,47.988056,443
+IXC,Chandigarh International,Chandigarh,India,Asia,Southern Asia,76.788611,30.673333,455
+POZ,Poznań–Ławica,Poznań,Poland,Europe,Central Europe,16.826389,52.421111,457
+JRO,Kilimanjaro International,Mount Kilimanjaro,Tanzania,Africa,Eastern Africa,37.074444,-3.429444,464
+KTW,Katowice International,Katowice,Poland,Europe,Central Europe,19.08,50.474167,467
+NSI,Yaoundé Nsimalen International,Yaoundé,Cameroon,Africa,Central Africa,11.553333,3.7225,470
+SVG,"Stavanger Airport, Sola",Stavanger,Norway,Europe,Northern Europe,5.637778,58.876667,476
+BBU,Baneasa International Airport,Bucharest,Romania,Europe,Eastern Europe,26.1021,44.503201,482
+TRS,Trieste – Friuli Venezia Giulia,Trieste,Italy,Europe,Southern Europe,13.472222,45.8275,483
+SLL,Salalah,Salalah,Oman,Asia,Western Asia,54.091389,17.038611,485
+COV,Cukurova International Airport,Mersin,Turkey,Asia,Western Asia,35.0675,36.896944,487
+LPL,Liverpool John Lennon,Liverpool,United Kingdom,Europe,Northern Europe,-2.849722,53.333611,488
+JMK,Mykonos Island National,Mykonos,Greece,Europe,Southern Europe,25.348056,37.435,491
+OVD,Asturias,Asturias,Spain,Europe,Southern Europe,-6.034722,43.563611,497
+NRN,Weeze,Düsseldorf,Germany,Europe,Central Europe,6.142222,51.6025,498
+UDR,Maharana Pratap,Udaipur,India,Asia,Southern Asia,73.896111,24.617778,500
+YYT,St. John's International,St. John s,Canada,North America,Northern America,-52.751944,47.618611,505
+TIF,Ta if Regional,Ta if,Saudi Arabia,Asia,Western Asia,40.544444,21.483333,506
+TIV,Tivat,Tivat,Montenegro,Europe,Southern Europe,18.723333,42.404722,512
+NDJ,N Djamena International,N Djamena,Chad,Africa,Central Africa,15.033889,12.133611,513
+TSR,Timișoara Traian Vuia International,Timișoara,Romania,Europe,Eastern Europe,21.337778,45.81,514
+LJU,Ljubljana Jože Pučnik,Ljubljana,Slovenia,Europe,Southern Europe,14.4575,46.223611,515
+DJE,Djerba–Zarzis International,Djerba,Tunisia,Africa,Northern Africa,10.775556,33.875,517
+DTM,Dortmund,Dortmund,Germany,Europe,Central Europe,7.612222,51.518333,521
+FKB,Karlsruhe/Baden-Baden,Karlsruhe,Germany,Europe,Central Europe,8.080556,48.779444,522
+LBV,Libreville International,Libreville,Gabon,Africa,Central Africa,9.412222,0.458611,523
+MIR,Monastir Habib Bourguiba International,Monastir,Tunisia,Africa,Northern Africa,10.754722,35.758056,532
+AIP,Adampur,Jalandhar,India,Asia,Southern Asia,75.760556,31.433056,533
+LYP,Faisalabad International,Faisalabad District,Pakistan,Asia,Southern Asia,72.994722,31.365,535
+LFW,Lomé–Tokoin International,Lomé,Togo,Africa,Western Africa,1.254444,6.165556,536
+BFS,Belfast International,Belfast,United Kingdom,Europe,Northern Europe,-6.215833,54.6575,538
+BNI,Benin,Benin City,Nigeria,Africa,Western Africa,5.599444,6.316944,546
+ORK,Cork,Cork,Ireland,Europe,Northern Europe,-8.491111,51.841389,549
+SKD,Samarkand International,Samarkand,Uzbekistan,Asia,Central Asia,66.984722,39.700556,551
+SXB,Strasbourg,Strasbourg,France,Europe,Western Europe,7.634444,48.541944,558
+LCY,London City,London,United Kingdom,Europe,Northern Europe,0.054167,51.505,559
+COO,Cadjehoun,Cotonou,Benin,Africa,Western Africa,2.384444,6.357222,563
+VIL,Dakhla,Dakhla,Unknown Region,Africa,Northern Africa,-15.931944,23.718333,573
+MJI,Mitiga International,Tripoli,Libya,Africa,Northern Africa,13.289722,32.893333,576
+PKR,Pokhara,Pokhara,Nepal,Asia,Southern Asia,83.981389,28.200556,578
+TTU,Sania Ramel,Tétouan,Morocco,Africa,Northern Africa,-5.328056,35.59,580
+GZT,Oğuzeli,Gaziantep,Turkey,Asia,Western Asia,37.478611,36.947222,588
+TRD,"Trondheim Airport, Værnes",Trondheim,Norway,Europe,Northern Europe,10.924167,63.4575,589
+OUD,Angads,Oujda,Morocco,Africa,Northern Africa,-1.923889,34.787222,591
+ATZ,Assiut,Asyut,Egypt,Africa,Northern Africa,31.011944,27.046389,593
+XRY,Jerez,Jerez de la Frontera,Spain,Europe,Southern Europe,-6.06,36.744722,594
+KAN,Mallam Aminu Kano International,Kano,Nigeria,Africa,Western Africa,8.524722,12.0475,603
+VRN,Verona Villafranca,Verona,Italy,Europe,Southern Europe,10.888056,45.396389,607
+EVE,"Harstad/Narvik Airport, Evenes",Narvik,Norway,Europe,Northern Europe,16.678056,68.491389,608
+HGA,Hargeisa,Hargeisa,Somalia,Africa,Eastern Africa,44.083889,9.513889,609
+RTM,Rotterdam The Hague,Rotterdam,Netherlands,Europe,Western Europe,4.430833,51.953056,611
+KMS,Kumasi,Kumasi,Ghana,Africa,Western Africa,-1.590833,6.714444,612
+CFU,Corfu International,Corfu,Greece,Europe,Southern Europe,19.911667,39.601944,613
+MYD,Malindi,Malindi,Kenya,Africa,Eastern Africa,40.101667,-3.229167,615
+LBA,Leeds Bradford,Leeds,United Kingdom,Europe,Northern Europe,-1.660556,53.865833,617
+JUB,Juba International,Juba,South Sudan,Africa,Eastern Africa,31.601111,4.871944,619
+SXR,Srinagar International,Srinagar,India,Asia,Southern Asia,74.774167,33.987222,620
+BJM,Bujumbura International,Bujumbura,Burundi,Africa,Eastern Africa,29.318611,-3.323889,624
+DLM,Dalaman,Dalaman,Turkey,Asia,Western Asia,28.7925,36.713056,626
+ASR,Erkilet International,Kayseri,Turkey,Asia,Western Asia,35.495556,38.770278,636
+NIM,Diori Hamani International,Niamey,Niger,Africa,Western Africa,2.176667,13.481111,649
+AAE,Rabah Bitat,Annaba,Algeria,Africa,Northern Africa,7.809167,36.822222,650
+HAS,Ha il Regional,Ha il,Saudi Arabia,Asia,Western Asia,41.686389,27.438056,653
+SUF,Lamezia Terme International,Lamezia Terme,Italy,Europe,Southern Europe,16.241667,38.908333,654
+GOP,Mahayogi Gorakhnath,Gorakhpur,India,Asia,Southern Asia,83.45,26.741111,656
 NDR,Nador International,Nador,Morocco,Africa,Northern Africa,-3.028333,34.988889,658
-URC,Ürümqi Diwopu International,Ürümqi,China,Asia,Eastern Asia,87.474167,43.907222,663
-BDS,Brindisi,Brindisi,Italy,Europe,Southern Europe,17.948056,40.660556,665
-EMA,East Midlands,Nottingham,United Kingdom,Europe,Northern Europe,-1.328056,52.831111,668
-BHO,Raja Bhoj,Bhopal,India,Asia,Southern Asia,77.3375,23.2875,671
-ILR,Ilorin International,Ilorin,Nigeria,Africa,Western Africa,4.493889,8.440278,672
-DED,Dehradun,Dehradun,India,Asia,Southern Asia,78.180278,30.189722,676
-SEN,London Southend,London,United Kingdom,Europe,Northern Europe,0.695556,51.571389,677
-VXE,Cesária Évora,São Vicente,Cape Verde,Africa,Western Africa,-25.054722,16.833611,681
-ABB,Asaba International,Asaba,Nigeria,Africa,Western Africa,6.667222,6.203056,682
-JNX,Naxos Island National,Naxos,Greece,Europe,Southern Europe,25.368611,37.082222,686
-JIB,Djibouti–Ambouli International,Balbala,Djibouti,Africa,Eastern Africa,43.159444,11.547222,690
-TZX,Trabzon,Trabzon,Turkey,Asia,Western Asia,39.789722,40.995,692
-GHV,Brașov-Ghimbav International Airport,Brasov,Romania,Europe,Eastern Europe,25.52,45.701667,693
-KDU,Skardu,Skardu,Unknown Region,Asia,Southern Asia,75.546389,35.333056,695
-PLQ,Palanga International,Palanga,Lithuania,Europe,Northern Europe,21.093889,55.973333,696
-KRS,"Kristiansand Airport, Kjevik",Kristiansand,Norway,Europe,Northern Europe,8.085278,58.204167,705
-BJV,Milas–Bodrum,Bodrum,Turkey,Asia,Western Asia,27.664444,37.250556,707
-BHK,Bukhara International,Bukhara,Uzbekistan,Asia,Central Asia,64.48,39.766389,711
-AAL,Aalborg,Aalborg,Denmark,Europe,Northern Europe,9.849167,57.092778,713
-SCV,Suceava International,Suceava,Romania,Europe,Eastern Europe,26.354167,47.6875,715
-UET,Quetta International,Quetta,Pakistan,Asia,Southern Asia,66.937778,30.251389,723
-IKA,Tehran Imam Khomeini International,Tehran,Iran,Asia,Southern Asia,51.152222,35.416111,724
-LLA,Luleå,Luleå,Sweden,Europe,Northern Europe,22.121944,65.543889,726
-BOJ,Burgas,Burgas,Bulgaria,Europe,Eastern Europe,27.515278,42.569722,737
-MMX,Malmö,Malmö,Sweden,Europe,Northern Europe,13.375,55.5425,739
-SEU,Seronera Airstrip,Seronera,Tanzania,Africa,Eastern Africa,34.821944,-2.457222,749
-FAE,Vágar,Sørvágur,Faroe Islands,Europe,Northern Europe,-7.293056,62.066389,753
-RZE,Rzeszów–Jasionka,Rzeszów,Poland,Europe,Central Europe,22.018889,50.11,754
-ENU,Akanu Ibiam International,Enugu,Nigeria,Africa,Western Africa,7.561944,6.474167,755
-OXB,Osvaldo Vieira International,Bissau,Guinea-Bissau,Africa,Western Africa,-15.653611,11.894722,761
-ASB,Ashgabat International,Ashgabat,Turkmenistan,Asia,Central Asia,58.360833,37.986944,764
-NMI,Navi Mumbai International Airport,Navi Mumbai,India,Asia,Southern Asia,73.06167,18.99194,766
-MWZ,Mwanza,Mwanza,Tanzania,Africa,Eastern Africa,32.932778,-2.444444,769
-CIT,Shymkent International,Shymkent,Kazakhstan,Asia,Central Asia,69.478889,42.364167,772
-CZL,Mohamed Boudiaf International,Constantine,Algeria,Africa,Northern Africa,6.620278,36.276111,773
-SBZ,Sibiu International,Sibiu,Romania,Europe,Eastern Europe,24.091389,45.785556,776
-TKU,Turku,Turku,Finland,Europe,Northern Europe,22.262778,60.514167,778
-KTT,Kittilä,Kittilä,Finland,Europe,Northern Europe,24.846944,67.701111,781
-ZAZ,Zaragoza,Zaragoza,Spain,Europe,Southern Europe,-1.041667,41.666111,782
-NJF,Al Najaf International,Najaf,Iraq,Asia,Western Asia,44.404167,31.989722,783
-BHD,George Best Belfast City,Belfast,United Kingdom,Europe,Northern Europe,-5.8725,54.618056,784
-ADE,Aden International Airport,Aden,Yemen,Asia,Western Asia,45.028801,12.8295,786
-TGM,Târgu Mureș International,Târgu Mureș,Romania,Europe,Eastern Europe,24.4125,46.467778,787
-QRW,Warri,Warri,Nigeria,Africa,Western Africa,5.820278,5.598889,789
-LEJ,Leipzig/Halle Airport,Leipzig,Germany,Europe,Central Europe,12.241667,51.4325,790
+AHO,Alghero-Fertilia,Alghero,Italy,Europe,Southern Europe,8.289722,40.630278,660
+VXE,Cesária Évora,São Vicente,Cape Verde,Africa,Western Africa,-25.054722,16.833611,662
+WIL,Wilson,Nairobi,Kenya,Africa,Eastern Africa,36.814722,-1.321667,665
+BLL,Billund,Billund,Denmark,Europe,Northern Europe,9.151667,55.740278,673
+NMI,Navi Mumbai International Airport,Navi Mumbai,India,Asia,Southern Asia,73.06167,18.99194,676
+BDS,Brindisi,Brindisi,Italy,Europe,Southern Europe,17.948056,40.660556,680
+EDL,Eldoret International,Eldoret,Kenya,Africa,Eastern Africa,35.238889,0.404722,681
+EMA,East Midlands,Nottingham,United Kingdom,Europe,Northern Europe,-1.328056,52.831111,684
+BZV,Maya-Maya,Brazzaville,Republic of the Congo,Africa,Central Africa,15.253056,-4.251667,686
+LAU,Manda,Lamu,Kenya,Africa,Eastern Africa,40.913056,-2.2525,689
+DED,Dehradun,Dehradun,India,Asia,Southern Asia,78.180278,30.189722,690
+DHM,Dharamsala airport,Dharamshala,India,Asia,Southern Asia,76.260556,32.165278,695
+IKA,Tehran Imam Khomeini International,Tehran,Iran,Asia,Southern Asia,51.152222,35.416111,696
+BHK,Bukhara International,Bukhara,Uzbekistan,Asia,Central Asia,64.48,39.766389,703
+JNX,Naxos Island National,Naxos,Greece,Europe,Southern Europe,25.368611,37.082222,704
+PLQ,Palanga International,Palanga,Lithuania,Europe,Northern Europe,21.093889,55.973333,707
+GHV,Brașov-Ghimbav International Airport,Brasov,Romania,Europe,Eastern Europe,25.52,45.701667,709
+KSC,Košice International,Košice,Slovakia,Europe,Central Europe,21.241111,48.663056,710
+SCV,Suceava International,Suceava,Romania,Europe,Eastern Europe,26.354167,47.6875,712
+JIB,Djibouti–Ambouli International,Balbala,Djibouti,Africa,Eastern Africa,43.159444,11.547222,714
+KDU,Skardu,Skardu,Unknown Region,Asia,Southern Asia,75.546389,35.333056,719
+URC,Ürümqi Diwopu International,Ürümqi,China,Asia,Eastern Asia,87.474167,43.907222,722
+SEN,London Southend,London,United Kingdom,Europe,Northern Europe,0.695556,51.571389,724
+KRS,"Kristiansand Airport, Kjevik",Kristiansand,Norway,Europe,Northern Europe,8.085278,58.204167,726
+BOJ,Burgas,Burgas,Bulgaria,Europe,Eastern Europe,27.515278,42.569722,731
+ABB,Asaba International,Asaba,Nigeria,Africa,Western Africa,6.667222,6.203056,734
+TER,Lajes Field,Terceira Island,Portugal,Europe,Southern Europe,-27.090833,38.761944,735
+TZX,Trabzon,Trabzon,Turkey,Asia,Western Asia,39.789722,40.995,738
+ILR,Ilorin International,Ilorin,Nigeria,Africa,Western Africa,4.493889,8.440278,745
+MMX,Malmö,Malmö,Sweden,Europe,Northern Europe,13.375,55.5425,746
+CZL,Mohamed Boudiaf International,Constantine,Algeria,Africa,Northern Africa,6.620278,36.276111,755
+ASB,Ashgabat International,Ashgabat,Turkmenistan,Asia,Central Asia,58.360833,37.986944,763
+BJV,Milas–Bodrum,Bodrum,Turkey,Asia,Western Asia,27.664444,37.250556,770
+SBZ,Sibiu International,Sibiu,Romania,Europe,Eastern Europe,24.091389,45.785556,774
+ZAZ,Zaragoza,Zaragoza,Spain,Europe,Southern Europe,-1.041667,41.666111,779
+BHO,Raja Bhoj,Bhopal,India,Asia,Southern Asia,77.3375,23.2875,780
+ENU,Akanu Ibiam International,Enugu,Nigeria,Africa,Western Africa,7.561944,6.474167,785
 PAS,Paros National,Parikia,Greece,Europe,Southern Europe,25.128611,37.010278,792
-KRN,Kiruna,Kiruna,Sweden,Europe,Northern Europe,20.336667,67.821944,794
-DIY,Diyarbakır,Diyarbakır,Turkey,Asia,Western Asia,40.201111,37.893889,800
-MQM,Mardin,Mardin,Turkey,Asia,Western Asia,40.631667,37.223333,801
-JER,Jersey,Saint Helier,Jersey,Europe,Northern Europe,-2.195278,49.207778,805
-EAS,San Sebastián,Donostia / San Sebastián,Spain,Europe,Southern Europe,-1.790556,43.356389,807
-ESU,Essaouira-Mogador,Essaouira,Morocco,Africa,Northern Africa,-9.681667,31.3975,809
-EUN,Hassan I,Laayoune,Unknown Region,Africa,Northern Africa,-13.219167,27.151667,816
-MAH,Menorca,Menorca,Spain,Europe,Southern Europe,4.218611,39.8625,822
-OSS,Osh,Osh,Kyrgyzstan,Asia,Central Asia,72.793333,40.608889,823
-GOA,Genoa Cristoforo Colombo,Genoa,Italy,Europe,Southern Europe,8.8375,44.413333,827
-LEI,Almería,Almería,Spain,Europe,Southern Europe,-2.37,36.843889,832
-MLH,Mulhouse/Basel EuroAirport French FR,Basel,Switzerland,Europe,Central Europe,7.529167,47.600833,835
-VGO,Vigo–Peinador,Vigo,Spain,Europe,Southern Europe,-8.626667,42.231667,837
-SDR,Santander,Santander,Spain,Europe,Southern Europe,-3.82,43.426944,839
-MIU,Maiduguri International Airport,Maiduguri,Nigeria,Africa,Western Africa,13.0809,11.8553,844
-LYR,"Svalbard Airport, Longyear",Longyearbyen,Svalbard & Jan Mayen,Europe,Northern Europe,15.465556,78.246111,845
-TML,Tamale,Tamale,Ghana,Africa,Western Africa,-0.863333,9.557222,847
-LIL,Lille,Lille,France,Europe,Western Europe,3.086944,50.563333,848
-VAN,Van Ferit Melen,Van,Turkey,Asia,Western Asia,43.332222,38.468333,854
-HSR,Rajkot International Airport,Rajkot,India,Asia,Southern Asia,71.028333,22.388056,856
-ERH,Moulay Ali Cherif,Errachidia,Morocco,Africa,Northern Africa,-4.398889,31.946944,858
-BHH,Bisha Domestic,Bisha,Saudi Arabia,Asia,Western Asia,42.620833,19.984444,873
-HTY,Hatay,Hatay Province,Turkey,Asia,Western Asia,36.284722,36.359722,879
-AQJ,King Hussein International,Aqaba,Jordan,Asia,Western Asia,35.018056,29.611667,884
-AOI,Marche Airport,Ancona,Italy,Europe,Southern Europe,13.360278,43.616667,885
-IXD,Allahabad,Allahabad,India,Asia,Southern Asia,81.733889,25.44,886
-GOH,Nuuk,Nuuk,Greenland,North America,Northern America,-51.678056,64.190833,887
-MPL,Montpellier–Méditerranée,Montpellier,France,Europe,Western Europe,3.961389,43.583333,888
-KKN,"Kirkenes Airport, Høybuktmoen",Kirkenes,Norway,Europe,Northern Europe,29.891389,69.725833,890
-AJF,Al-Jawf Domestic,Al Jawf Region,Saudi Arabia,Asia,Western Asia,40.1,29.785,891
-AES,"Ålesund Airport, Vigra",Ålesund,Norway,Europe,Northern Europe,6.110278,62.560278,893
-YNB,Yanbu,Yanbu,Saudi Arabia,Asia,Western Asia,38.063333,24.144167,895
-IOA,Ioannina National,Ioannina,Greece,Europe,Southern Europe,20.8225,39.696389,896
-HAU,"Haugesund Airport, Karmøy",Haugesund,Norway,Europe,Northern Europe,5.208333,59.345278,899
-MJT,Mytilene International,Mytilene,Greece,Europe,Southern Europe,26.602222,39.053333,900
-PSR,Abruzzo,Pescara,Italy,Europe,Southern Europe,14.186667,42.431667,904
-KYA,Konya,Konya,Turkey,Asia,Western Asia,32.561944,37.978889,905
-MLO,Milos Island National,"Plaka, Milos",Greece,Europe,Southern Europe,24.472778,36.696667,906
-JLR,Jabalpur,Jabalpur,India,Asia,Southern Asia,80.051944,23.177778,908
-REG,Reggio Calabria,Reggio Calabria,Italy,Europe,Southern Europe,15.653611,38.071944,913
-IXJ,Jammu,Jammu,Unknown Region,Asia,Southern Asia,74.8375,32.689167,915
-RMU,Región de Murcia,Murcia,Spain,Europe,Southern Europe,-1.1279,37.8062,916
-AAR,Aarhus,Aarhus,Denmark,Europe,Northern Europe,10.619444,56.303889,922
-GZP,Gazipaşa,Gazipaşa,Turkey,Asia,Western Asia,32.290278,36.298056,926
-OHD,Ohrid St. Paul the Apostle,Ohrid,Republic of North Macedonia,Europe,Southern Europe,20.742222,41.18,929
-INI,Niš Constantine the Great,Niš,Serbia,Europe,Southern Europe,21.853611,43.337222,931
-SZF,Samsun-Çarşamba,Samsun,Turkey,Asia,Western Asia,36.567222,41.254444,933
-TAT,Poprad–Tatry,Poprad,Slovakia,Europe,Central Europe,20.241111,49.073611,938
-OMR,Oradea International,Oradea,Romania,Europe,Eastern Europe,21.9025,47.025278,945
-DWC,Al Maktoum International,Dubai,United Arab Emirates,Asia,Western Asia,55.16,24.896111,947
-IXL,Kushok Bakula Rimpochee,Leh,Unknown Region,Asia,Southern Asia,77.546389,34.135833,951
-RKT,Ras Al Khaimah International,Ras al-Khaimah,United Arab Emirates,Asia,Western Asia,55.938889,25.613611,960
-BSR,Basra International,Basra,Iraq,Asia,Western Asia,47.662222,30.549167,965
-NYO,Stockholm Skavsta,Stockholm,Sweden,Europe,Northern Europe,16.912222,58.788611,971
-GRO,Girona–Costa Brava,Girona,Spain,Europe,Southern Europe,2.760556,41.900833,975
-ZAD,Zadar,Zadar,Croatia,Europe,Southern Europe,15.346667,44.108333,977
-AKR,Akure,Akure,Nigeria,Africa,Western Africa,5.3,7.25,979
-NQY,Cornwall Airport Newquay,Newquay,United Kingdom,Europe,Northern Europe,-5.001667,50.443333,981
-ZTH,Zakynthos International,Zakynthos Island,Greece,Europe,Southern Europe,20.884167,37.750833,986
-GWL,Gwalior,Gwalior,India,Asia,Southern Asia,78.227778,26.293333,988
-BOO,Bodø,Bodø,Norway,Europe,Northern Europe,14.365278,67.269167,989
-DEB,Debrecen International,Debrecen,Hungary,Europe,Central Europe,21.615278,47.488889,991
-BOH,Bournemouth,Bournemouth,United Kingdom,Europe,Northern Europe,-1.8425,50.78,995
-LDE,Tarbes–Lourdes–Pyrénées,Lourdes,France,Europe,Western Europe,-0.002778,43.185556,1001
-KGS,Kos Island International,Kos,Greece,Europe,Southern Europe,27.091667,36.793333,1004
-AKX,Aktobe,Aktobe,Kazakhstan,Asia,Central Asia,57.206667,50.245833,1005
-KIR,Kerry,County Kerry,Ireland,Europe,Northern Europe,-9.523889,52.180833,1017
-TPS,Vincenzo Florio Airport Trapani–Birgi,Trapani,Italy,Europe,Southern Europe,12.494167,37.9075,1018
-QUO,Akwa Ibom,Uyo,Nigeria,Africa,Western Africa,8.091389,4.873889,1021
-PUY,Pula,Pula,Croatia,Europe,Southern Europe,13.922222,44.893611,1022
-SFA,Sfax–Thyna International,Sfax,Tunisia,Africa,Northern Africa,10.691111,34.718056,1030
-IOM,Isle of Man,Douglas,Isle of Man,Europe,Northern Europe,-4.624167,54.083333,1031
-GRZ,Graz,Graz,Austria,Europe,Central Europe,15.44,46.993611,1033
-JDH,Jodhpur,Jodhpur,India,Asia,Southern Asia,73.048889,26.251111,1034
-ULH,Prince Abdul Majeed bin Abdulaziz Domestic,Al-`Ula,Saudi Arabia,Asia,Western Asia,38.105278,26.489722,1036
-ABZ,Aberdeen,Aberdeen,United Kingdom,Europe,Northern Europe,-2.200278,57.204167,1040
-AXD,Alexandroupolis International,Alexandroupoli,Greece,Europe,Southern Europe,25.956389,40.855833,1041
-UME,Umeå,Umeå,Sweden,Europe,Northern Europe,20.282778,63.791944,1050
-GCI,Guernsey,Saint Peter Port,Guernsey,Europe,Northern Europe,-2.601944,49.434722,1051
-YZV,Sept-Îles,Sept-Îles,Canada,North America,Northern America,-66.265556,50.223333,1052
-TMS,São Tomé International,São Tomé,São Tomé & Príncipe,Africa,Central Africa,6.712222,0.378056,1055
-SSG,Malabo International,Malabo,Equatorial Guinea,Africa,Central Africa,8.708611,3.755278,1056
-YYG,Charlottetown,Charlottetown,Canada,North America,Northern America,-63.125556,46.289167,1059
-ASM,Asmara International,Asmara,Eritrea,Africa,Eastern Africa,38.910556,15.291944,1060
-GUW,Atyrau,Atyrau,Kazakhstan,Asia,Central Asia,51.821389,47.121944,1067
-LLI,Lalibela,Lalibela,Ethiopia,Africa,Eastern Africa,38.98,11.975,1070
-SPC,La Palma,Santa Cruz de La Palma,Spain,Europe,Southern Europe,-17.755556,28.626389,1072
-PEG,San Francesco d Assisi,Perugia,Italy,Europe,Southern Europe,12.510278,43.097222,1073
-HDO,Hindon Airport,Ghaziabad,India,Asia,Southern Asia,77.342137,28.70579,1074
-ABT,Al-Baha Domestic,Al Bahah,Saudi Arabia,Asia,Western Asia,41.634167,20.296111,1083
-RMF,Marsa Alam International,Marsa Alam,Egypt,Africa,Northern Africa,34.583611,25.557222,1084
-TLM,Zenata – Messali El Hadj,Tlemcen,Algeria,Africa,Northern Africa,-1.457778,35.013333,1087
-CWL,Cardiff,Cardiff,United Kingdom,Europe,Northern Europe,-3.343333,51.396667,1097
-BIA,Bastia – Poretta,Bastia,France,Europe,Western Europe,9.484722,42.55,1099
-OUL,Oulu,Oulu,Finland,Europe,Northern Europe,25.354444,64.93,1100
-AJA,Ajaccio Napoleon Bonaparte,Ajaccio,France,Europe,Western Europe,8.8025,41.923889,1101
-AAN,Al Ain International,Al Ain,United Arab Emirates,Asia,Western Asia,55.609167,24.261667,1103
-ALF,Alta,Alta,Norway,Europe,Northern Europe,23.371667,69.976111,1110
-FMO,Münster Osnabrück International,Münster,Germany,Europe,Central Europe,7.684722,52.134722,1114
-GNY,Sanliurfa,Şanlıurfa,Turkey,Asia,Western Asia,38.898752,37.447658,1115
-IBA,Ibadan,Ibadan,Nigeria,Africa,Western Africa,3.978333,7.3625,1122
-BGF,Bangui M Poko International,Bangui,Central African Republic,Africa,Central Africa,18.52,4.397778,1123
-LOK,Lodwar,Lodwar,Kenya,Africa,Eastern Africa,35.605556,3.121667,1126
-INV,Inverness,Inverness,United Kingdom,Europe,Northern Europe,-4.05,57.54,1127
-MOL,"Molde Airport, Årø",Molde,Norway,Europe,Northern Europe,7.2625,62.744722,1140
-JSI,Skiathos Island National,Skiathos,Greece,Europe,Southern Europe,23.503611,39.177222,1147
-URA,Oral Ak Zhol,Oral,Kazakhstan,Asia,Central Asia,51.541667,51.151111,1154
-AQI,Al Qaisumah/Hafr Al Batin,Qaisumah,Saudi Arabia,Asia,Western Asia,46.125,28.335278,1157
-SCO,Aktau,Aktau,Kazakhstan,Asia,Central Asia,51.091944,43.86,1158
-RAE,Arar Domestic,Arar,Saudi Arabia,Asia,Western Asia,41.138333,30.906667,1162
-VST,Stockholm Västerås,Stockholm,Sweden,Europe,Northern Europe,16.633611,59.589444,1163
-YIN,Yining,Ghulja,China,Asia,Eastern Asia,81.328889,43.955278,1164
-LKN,Leknes,Leknes,Norway,Europe,Northern Europe,13.611944,68.154444,1165
-SOU,Southampton,Southampton,United Kingdom,Europe,Northern Europe,-1.356667,50.950278,1170
-BJA,Abane Ramdane,Béjaïa,Algeria,Africa,Northern Africa,5.07,36.711944,1171
-DRS,Dresden,Dresden,Germany,Europe,Central Europe,13.768056,51.134444,1178
-OSD,Åre Östersund,Östersund,Sweden,Europe,Northern Europe,14.500278,63.194444,1184
-OSR,Leoš Janáček Airport Ostrava,Ostrava,Czechia,Europe,Central Europe,18.111111,49.696111,1193
-SFT,Skellefteå,Skellefteå,Sweden,Europe,Northern Europe,21.076944,64.624722,1198
-AZN,Andizhan,Andijan,Uzbekistan,Asia,Central Asia,72.293889,40.727778,1208
-IXU,Aurangabad,Aurangabad,India,Asia,Southern Asia,75.398056,19.862778,1209
-JIJ,Jijiga,Jijiga,Ethiopia,Africa,Eastern Africa,42.912614,9.333482,1214
-EXT,Exeter,Exeter,United Kingdom,Europe,Northern Europe,-3.413889,50.734444,1216
-BHJ,Bhuj,Bhuj,India,Asia,Southern Asia,69.670278,23.287778,1218
-BZO,Bolzano Airport,Bolzano,Italy,Europe,Southern Europe,11.3264,46.460201,1221
-AAT,Altay,Altay Prefecture,China,Asia,Eastern Asia,88.085833,47.750556,1224
-TJK,Tokat,Tokat,Turkey,Asia,Western Asia,36.366667,40.307222,1226
-AGR,Agra,Agra,India,Asia,Southern Asia,77.960833,27.155833,1229
-BHR,Bharatpur,Bharatpur,Nepal,Asia,Southern Asia,84.428056,27.678056,1230
-EFL,Kephalonia International,Cephalonia,Greece,Europe,Southern Europe,20.500556,38.12,1241
-GDQ,Gondar,Gondar,Ethiopia,Africa,Eastern Africa,37.434167,12.52,1242
-FRO,Florø,Florø,Norway,Europe,Northern Europe,5.024722,61.583611,1243
-AEY,Akureyri,Akureyri,Iceland,Europe,Northern Europe,-18.072222,65.658611,1250
-IVL,Ivalo,Ivalo,Finland,Europe,Northern Europe,27.405278,68.607222,1255
-BEN,Benina International,Benghazi,Libya,Africa,Northern Africa,20.269444,32.096667,1256
-CRA,Craiova International,Craiova,Romania,Europe,Eastern Europe,23.888611,44.318056,1264
-AZR,Touat-Cheikh Sidi Mohamed Belkebir,Adrar,Algeria,Africa,Northern Africa,-0.186389,27.8375,1265
-NBE,Enfidha–Hammamet International,Enfidha,Tunisia,Africa,Northern Africa,10.438333,36.075556,1273
-SMI,Samos International,Samos,Greece,Europe,Southern Europe,26.911667,37.69,1277
-HOF,Al-Ahsa International,Hofuf,Saudi Arabia,Asia,Western Asia,49.485278,25.285278,1285
-KSL,Kassala,Kassala,Sudan,Africa,Northern Africa,36.328889,15.3875,1288
-MVR,Salak,Maroua,Cameroon,Africa,Central Africa,14.2575,10.451389,1294
-FSC,Figari–Sud Corse,Figari,France,Europe,Western Europe,9.096667,41.502222,1296
-GMO,Gombe Lawanti International,Gombe,Nigeria,Africa,Western Africa,10.898889,10.298056,1298
-MST,Maastricht Aachen,Maastricht,Netherlands,Europe,Western Europe,5.776944,50.915833,1299
-SVJ,"Svolvær Airport, Helle",Svolvær,Norway,Europe,Northern Europe,14.669444,68.243889,1305
-FSP,Saint-Pierre,Saint-Pierre,St. Pierre & Miquelon,North America,Northern America,-56.174444,46.763333,1308
-BRQ,Brno–Tuřany,Brno,Czechia,Europe,Central Europe,16.694444,49.151389,1311
-TBO,Tabora,Tabora,Tanzania,Africa,Eastern Africa,32.831111,-5.076667,1316
-KEP,Nepalgunj,Nepalgunj,Nepal,Asia,Southern Asia,81.666944,28.103611,1317
+CIT,Shymkent International,Shymkent,Kazakhstan,Asia,Central Asia,69.478889,42.364167,797
+OXB,Osvaldo Vieira International,Bissau,Guinea-Bissau,Africa,Western Africa,-15.653611,11.894722,798
+UET,Quetta International,Quetta,Pakistan,Asia,Southern Asia,66.937778,30.251389,799
+MWZ,Mwanza,Mwanza,Tanzania,Africa,Eastern Africa,32.932778,-2.444444,807
+BHD,George Best Belfast City,Belfast,United Kingdom,Europe,Northern Europe,-5.8725,54.618056,809
+DIY,Diyarbakır,Diyarbakır,Turkey,Asia,Western Asia,40.201111,37.893889,812
+QRW,Warri,Warri,Nigeria,Africa,Western Africa,5.820278,5.598889,814
+TGM,Târgu Mureș International,Târgu Mureș,Romania,Europe,Eastern Europe,24.4125,46.467778,817
+EAS,San Sebastián,Donostia / San Sebastián,Spain,Europe,Southern Europe,-1.790556,43.356389,821
+FAE,Vágar,Sørvágur,Faroe Islands,Europe,Northern Europe,-7.293056,62.066389,822
+NJF,Al Najaf International,Najaf,Iraq,Asia,Western Asia,44.404167,31.989722,823
+SEU,Seronera Airstrip,Seronera,Tanzania,Africa,Eastern Africa,34.821944,-2.457222,824
+LLA,Luleå,Luleå,Sweden,Europe,Northern Europe,22.121944,65.543889,825
+KTT,Kittilä,Kittilä,Finland,Europe,Northern Europe,24.846944,67.701111,826
+MPL,Montpellier–Méditerranée,Montpellier,France,Europe,Western Europe,3.961389,43.583333,833
+AAL,Aalborg,Aalborg,Denmark,Europe,Northern Europe,9.849167,57.092778,835
+MAH,Menorca,Menorca,Spain,Europe,Southern Europe,4.218611,39.8625,836
+KRN,Kiruna,Kiruna,Sweden,Europe,Northern Europe,20.336667,67.821944,837
+ESU,Essaouira-Mogador,Essaouira,Morocco,Africa,Northern Africa,-9.681667,31.3975,852
+ADE,Aden International Airport,Aden,Yemen,Asia,Western Asia,45.028801,12.8295,853
+RZE,Rzeszów–Jasionka,Rzeszów,Poland,Europe,Central Europe,22.018889,50.11,854
+SDR,Santander,Santander,Spain,Europe,Southern Europe,-3.82,43.426944,861
+MLH,Mulhouse/Basel EuroAirport French FR,Basel,Switzerland,Europe,Central Europe,7.529167,47.600833,867
+GOA,Genoa Cristoforo Colombo,Genoa,Italy,Europe,Southern Europe,8.8375,44.413333,875
+LIL,Lille,Lille,France,Europe,Western Europe,3.086944,50.563333,876
+OSS,Osh,Osh,Kyrgyzstan,Asia,Central Asia,72.793333,40.608889,878
+EUN,Hassan I,Laayoune,Unknown Region,Africa,Northern Africa,-13.219167,27.151667,881
+VAN,Van Ferit Melen,Van,Turkey,Asia,Western Asia,43.332222,38.468333,884
+GOH,Nuuk,Nuuk,Greenland,North America,Northern America,-51.678056,64.190833,889
+LYR,"Svalbard Airport, Longyear",Longyearbyen,Svalbard & Jan Mayen,Europe,Northern Europe,15.465556,78.246111,892
+ERH,Moulay Ali Cherif,Errachidia,Morocco,Africa,Northern Africa,-4.398889,31.946944,894
+LEJ,Leipzig/Halle Airport,Leipzig,Germany,Europe,Central Europe,12.241667,51.4325,896
+JLR,Jabalpur,Jabalpur,India,Asia,Southern Asia,80.051944,23.177778,897
+HTY,Hatay,Hatay Province,Turkey,Asia,Western Asia,36.284722,36.359722,900
+HSR,Rajkot International Airport,Rajkot,India,Asia,Southern Asia,71.028333,22.388056,901
+VGO,Vigo–Peinador,Vigo,Spain,Europe,Southern Europe,-8.626667,42.231667,902
+LDE,Tarbes–Lourdes–Pyrénées,Lourdes,France,Europe,Western Europe,-0.002778,43.185556,904
+JER,Jersey,Saint Helier,Jersey,Europe,Northern Europe,-2.195278,49.207778,905
+LEI,Almería,Almería,Spain,Europe,Southern Europe,-2.37,36.843889,909
+TKU,Turku,Turku,Finland,Europe,Northern Europe,22.262778,60.514167,911
+PSR,Abruzzo,Pescara,Italy,Europe,Southern Europe,14.186667,42.431667,918
+AQJ,King Hussein International,Aqaba,Jordan,Asia,Western Asia,35.018056,29.611667,919
+MLO,Milos Island National,"Plaka, Milos",Greece,Europe,Southern Europe,24.472778,36.696667,920
+KYA,Konya,Konya,Turkey,Asia,Western Asia,32.561944,37.978889,921
+IOA,Ioannina National,Ioannina,Greece,Europe,Southern Europe,20.8225,39.696389,928
+BHH,Bisha Domestic,Bisha,Saudi Arabia,Asia,Western Asia,42.620833,19.984444,929
+HAU,"Haugesund Airport, Karmøy",Haugesund,Norway,Europe,Northern Europe,5.208333,59.345278,931
+IXL,Kushok Bakula Rimpochee,Leh,Unknown Region,Asia,Southern Asia,77.546389,34.135833,934
+IXJ,Jammu,Jammu,Unknown Region,Asia,Southern Asia,74.8375,32.689167,938
+OHD,Ohrid St. Paul the Apostle,Ohrid,Republic of North Macedonia,Europe,Southern Europe,20.742222,41.18,941
+GZP,Gazipaşa,Gazipaşa,Turkey,Asia,Western Asia,32.290278,36.298056,944
+REG,Reggio Calabria,Reggio Calabria,Italy,Europe,Southern Europe,15.653611,38.071944,947
+IXD,Allahabad,Allahabad,India,Asia,Southern Asia,81.733889,25.44,949
+AAR,Aarhus,Aarhus,Denmark,Europe,Northern Europe,10.619444,56.303889,951
+MJT,Mytilene International,Mytilene,Greece,Europe,Southern Europe,26.602222,39.053333,952
+AJF,Al-Jawf Domestic,Al Jawf Region,Saudi Arabia,Asia,Western Asia,40.1,29.785,953
+ZAD,Zadar,Zadar,Croatia,Europe,Southern Europe,15.346667,44.108333,955
+UME,Umeå,Umeå,Sweden,Europe,Northern Europe,20.282778,63.791944,956
+TAT,Poprad–Tatry,Poprad,Slovakia,Europe,Central Europe,20.241111,49.073611,962
+RMU,Región de Murcia,Murcia,Spain,Europe,Southern Europe,-1.1279,37.8062,963
+GRO,Girona–Costa Brava,Girona,Spain,Europe,Southern Europe,2.760556,41.900833,964
+TML,Tamale,Tamale,Ghana,Africa,Western Africa,-0.863333,9.557222,968
+KKN,"Kirkenes Airport, Høybuktmoen",Kirkenes,Norway,Europe,Northern Europe,29.891389,69.725833,970
+OMR,Oradea International,Oradea,Romania,Europe,Eastern Europe,21.9025,47.025278,971
+INI,Niš Constantine the Great,Niš,Serbia,Europe,Southern Europe,21.853611,43.337222,973
+DEB,Debrecen International,Debrecen,Hungary,Europe,Central Europe,21.615278,47.488889,978
+ZTH,Zakynthos International,Zakynthos Island,Greece,Europe,Southern Europe,20.884167,37.750833,982
+AOI,Marche Airport,Ancona,Italy,Europe,Southern Europe,13.360278,43.616667,986
+NYO,Stockholm Skavsta,Stockholm,Sweden,Europe,Northern Europe,16.912222,58.788611,988
+DWC,Al Maktoum International,Dubai,United Arab Emirates,Asia,Western Asia,55.16,24.896111,993
+LKN,Leknes,Leknes,Norway,Europe,Northern Europe,13.611944,68.154444,998
+YNB,Yanbu,Yanbu,Saudi Arabia,Asia,Western Asia,38.063333,24.144167,999
+AKR,Akure,Akure,Nigeria,Africa,Western Africa,5.3,7.25,1000
+CWL,Cardiff,Cardiff,United Kingdom,Europe,Northern Europe,-3.343333,51.396667,1003
+IOM,Isle of Man,Douglas,Isle of Man,Europe,Northern Europe,-4.624167,54.083333,1007
+BSR,Basra International,Basra,Iraq,Asia,Western Asia,47.662222,30.549167,1008
+ABT,Al-Baha Domestic,Al Bahah,Saudi Arabia,Asia,Western Asia,41.634167,20.296111,1009
+LOK,Lodwar,Lodwar,Kenya,Africa,Eastern Africa,35.605556,3.121667,1011
+BOO,Bodø,Bodø,Norway,Europe,Northern Europe,14.365278,67.269167,1012
+RKT,Ras Al Khaimah International,Ras al-Khaimah,United Arab Emirates,Asia,Western Asia,55.938889,25.613611,1027
+ASM,Asmara International,Asmara,Eritrea,Africa,Eastern Africa,38.910556,15.291944,1032
+NQY,Cornwall Airport Newquay,Newquay,United Kingdom,Europe,Northern Europe,-5.001667,50.443333,1033
+AES,"Ålesund Airport, Vigra",Ålesund,Norway,Europe,Northern Europe,6.110278,62.560278,1037
+BOH,Bournemouth,Bournemouth,United Kingdom,Europe,Northern Europe,-1.8425,50.78,1044
+RMF,Marsa Alam International,Marsa Alam,Egypt,Africa,Northern Africa,34.583611,25.557222,1046
+JDH,Jodhpur,Jodhpur,India,Asia,Southern Asia,73.048889,26.251111,1047
+SFA,Sfax–Thyna International,Sfax,Tunisia,Africa,Northern Africa,10.691111,34.718056,1048
+QUO,Akwa Ibom,Uyo,Nigeria,Africa,Western Africa,8.091389,4.873889,1049
+PUY,Pula,Pula,Croatia,Europe,Southern Europe,13.922222,44.893611,1054
+TPS,Vincenzo Florio Airport Trapani–Birgi,Trapani,Italy,Europe,Southern Europe,12.494167,37.9075,1056
+SPC,La Palma,Santa Cruz de La Palma,Spain,Europe,Southern Europe,-17.755556,28.626389,1057
+ULH,Prince Abdul Majeed bin Abdulaziz Domestic,Al-`Ula,Saudi Arabia,Asia,Western Asia,38.105278,26.489722,1059
+SZF,Samsun-Çarşamba,Samsun,Turkey,Asia,Western Asia,36.567222,41.254444,1061
+AXD,Alexandroupolis International,Alexandroupoli,Greece,Europe,Southern Europe,25.956389,40.855833,1062
+SOU,Southampton,Southampton,United Kingdom,Europe,Northern Europe,-1.356667,50.950278,1064
+ALF,Alta,Alta,Norway,Europe,Northern Europe,23.371667,69.976111,1068
+KIR,Kerry,County Kerry,Ireland,Europe,Northern Europe,-9.523889,52.180833,1071
+TMS,São Tomé International,São Tomé,São Tomé & Príncipe,Africa,Central Africa,6.712222,0.378056,1075
+SSG,Malabo International,Malabo,Equatorial Guinea,Africa,Central Africa,8.708611,3.755278,1077
+GRZ,Graz,Graz,Austria,Europe,Central Europe,15.44,46.993611,1082
+MQM,Mardin,Mardin,Turkey,Asia,Western Asia,40.631667,37.223333,1090
+GWL,Gwalior,Gwalior,India,Asia,Southern Asia,78.227778,26.293333,1092
+HDO,Hindon Airport,Ghaziabad,India,Asia,Southern Asia,77.342137,28.70579,1097
+LLI,Lalibela,Lalibela,Ethiopia,Africa,Eastern Africa,38.98,11.975,1101
+PEG,San Francesco d Assisi,Perugia,Italy,Europe,Southern Europe,12.510278,43.097222,1102
+YZV,Sept-Îles,Sept-Îles,Canada,North America,Northern America,-66.265556,50.223333,1114
+KGS,Kos Island International,Kos,Greece,Europe,Southern Europe,27.091667,36.793333,1118
+URA,Oral Ak Zhol,Oral,Kazakhstan,Asia,Central Asia,51.541667,51.151111,1119
+AAN,Al Ain International,Al Ain,United Arab Emirates,Asia,Western Asia,55.609167,24.261667,1128
+AJA,Ajaccio Napoleon Bonaparte,Ajaccio,France,Europe,Western Europe,8.8025,41.923889,1129
+BGF,Bangui M Poko International,Bangui,Central African Republic,Africa,Central Africa,18.52,4.397778,1146
+GUW,Atyrau,Atyrau,Kazakhstan,Asia,Central Asia,51.821389,47.121944,1149
+IBA,Ibadan,Ibadan,Nigeria,Africa,Western Africa,3.978333,7.3625,1153
+ABZ,Aberdeen,Aberdeen,United Kingdom,Europe,Northern Europe,-2.200278,57.204167,1157
+TLM,Zenata – Messali El Hadj,Tlemcen,Algeria,Africa,Northern Africa,-1.457778,35.013333,1159
+YYG,Charlottetown,Charlottetown,Canada,North America,Northern America,-63.125556,46.289167,1167
+BJA,Abane Ramdane,Béjaïa,Algeria,Africa,Northern Africa,5.07,36.711944,1168
+FMO,Münster Osnabrück International,Münster,Germany,Europe,Central Europe,7.684722,52.134722,1172
+BZO,Bolzano Airport,Bolzano,Italy,Europe,Southern Europe,11.3264,46.460201,1174
+RAE,Arar Domestic,Arar,Saudi Arabia,Asia,Western Asia,41.138333,30.906667,1179
+YIN,Yining,Ghulja,China,Asia,Eastern Asia,81.328889,43.955278,1181
+EXT,Exeter,Exeter,United Kingdom,Europe,Northern Europe,-3.413889,50.734444,1184
+AQI,Al Qaisumah/Hafr Al Batin,Qaisumah,Saudi Arabia,Asia,Western Asia,46.125,28.335278,1186
+BIA,Bastia – Poretta,Bastia,France,Europe,Western Europe,9.484722,42.55,1187
+MIU,Maiduguri International Airport,Maiduguri,Nigeria,Africa,Western Africa,13.0809,11.8553,1189
+JSI,Skiathos Island National,Skiathos,Greece,Europe,Southern Europe,23.503611,39.177222,1190
+MOL,"Molde Airport, Årø",Molde,Norway,Europe,Northern Europe,7.2625,62.744722,1196
+IXU,Aurangabad,Aurangabad,India,Asia,Southern Asia,75.398056,19.862778,1219
+AZN,Andizhan,Andijan,Uzbekistan,Asia,Central Asia,72.293889,40.727778,1220
+AAT,Altay,Altay Prefecture,China,Asia,Eastern Asia,88.085833,47.750556,1227
+RNS,Rennes–Saint-Jacques,Rennes,France,Europe,Western Europe,-1.732222,48.071944,1232
+TJK,Tokat,Tokat,Turkey,Asia,Western Asia,36.366667,40.307222,1234
+OUL,Oulu,Oulu,Finland,Europe,Northern Europe,25.354444,64.93,1235
+SMI,Samos International,Samos,Greece,Europe,Southern Europe,26.911667,37.69,1238
+JIJ,Jijiga,Jijiga,Ethiopia,Africa,Eastern Africa,42.912614,9.333482,1239
+NMA,Namangan,Namangan,Uzbekistan,Asia,Central Asia,71.556944,40.985,1241
+IVL,Ivalo,Ivalo,Finland,Europe,Northern Europe,27.405278,68.607222,1243
+INV,Inverness,Inverness,United Kingdom,Europe,Northern Europe,-4.05,57.54,1250
+OSR,Leoš Janáček Airport Ostrava,Ostrava,Czechia,Europe,Central Europe,18.111111,49.696111,1253
+FRO,Florø,Florø,Norway,Europe,Northern Europe,5.024722,61.583611,1255
+SVJ,"Svolvær Airport, Helle",Svolvær,Norway,Europe,Northern Europe,14.669444,68.243889,1263
+GDQ,Gondar,Gondar,Ethiopia,Africa,Eastern Africa,37.434167,12.52,1264
+GGR,Garowe,Garoe,Somalia,Africa,Eastern Africa,48.5675,8.458056,1266
+PHH,Pokhara International Airport,Pokhara,Nepal,Asia,Southern Asia,84.0147,28.1838,1268
+NBE,Enfidha–Hammamet International,Enfidha,Tunisia,Africa,Northern Africa,10.438333,36.075556,1275
+VLL,Valladolid,Valladolid,Spain,Europe,Southern Europe,-4.851944,41.706111,1279
+DRS,Dresden,Dresden,Germany,Europe,Central Europe,13.768056,51.134444,1282
+AGR,Agra,Agra,India,Asia,Southern Asia,77.960833,27.155833,1284
+GNY,Sanliurfa,Şanlıurfa,Turkey,Asia,Western Asia,38.898752,37.447658,1290
+HOF,Al-Ahsa International,Hofuf,Saudi Arabia,Asia,Western Asia,49.485278,25.285278,1291
+KSL,Kassala,Kassala,Sudan,Africa,Northern Africa,36.328889,15.3875,1293
+BWA,Gautam Buddha,Siddharthanagar,Nepal,Asia,Southern Asia,83.416389,27.505833,1296
+UGC,Urgench International,Urgench,Uzbekistan,Asia,Central Asia,60.641667,41.584167,1298
+BHJ,Bhuj,Bhuj,India,Asia,Southern Asia,69.670278,23.287778,1300
+KVA,Kavala International,Kavala,Greece,Europe,Southern Europe,24.619167,40.913333,1303
+BEN,Benina International,Benghazi,Libya,Africa,Northern Africa,20.269444,32.096667,1311
+AZR,Touat-Cheikh Sidi Mohamed Belkebir,Adrar,Algeria,Africa,Northern Africa,-0.186389,27.8375,1316
+CRA,Craiova International,Craiova,Romania,Europe,Eastern Europe,23.888611,44.318056,1317
+TBO,Tabora,Tabora,Tanzania,Africa,Eastern Africa,32.831111,-5.076667,1318
+AYJ,Ayodhya Airport,Faizābād,India,Asia,Southern Asia,82.163664,26.747736,1324
+LUZ,Lublin,Lublin,Poland,Europe,Central Europe,22.690556,51.231389,1326
+EFL,Kephalonia International,Cephalonia,Greece,Europe,Southern Europe,20.500556,38.12,1334
+KNU,Kanpur,Kanpur,India,Asia,Southern Asia,80.409174,26.409102,1337
+DSE,Combolcha,Dessie,Ethiopia,Africa,Eastern Africa,39.716667,11.083333,1340
+NOC,Ireland West Airport Knock,"Knock, County Mayo",Ireland,Europe,Northern Europe,-8.818611,53.910278,1342
+GMO,Gombe Lawanti International,Gombe,Nigeria,Africa,Western Africa,10.898889,10.298056,1349
+MZR,Mazar-i-Sharif International,Mazar-i-Sharif,Afghanistan,Asia,Southern Asia,67.209444,36.706944,1350
 DPS,Ngurah Rai International,Denpasar,Indonesia,Asia,South-Eastern Asia,115.167222,-8.748056,51
-CGK,Soekarno–Hatta International,Jakarta,Indonesia,Asia,South-Eastern Asia,106.655833,-6.125556,85
-LOP,Lombok International,"Praya, Lombok",Indonesia,Asia,South-Eastern Asia,116.276667,-8.757222,291
-SUB,Juanda International,Surabaya,Indonesia,Asia,South-Eastern Asia,112.786944,-7.379722,400
-YIA,Yogyakarta International Airport,Yogyakarta,Indonesia,Asia,South-Eastern Asia,110.05448,-7.907459,427
-LBJ,Komodo,Labuan Bajo,Indonesia,Asia,South-Eastern Asia,119.889167,-8.486667,448
-UPG,Sultan Hasanuddin International,Makassar,Indonesia,Asia,South-Eastern Asia,119.554167,-5.061667,460
-SRG,Ahmad Yani International,Semarang,Indonesia,Asia,South-Eastern Asia,110.374167,-6.971389,584
-BPN,Sultan Aji Muhammad Sulaiman,Balikpapan,Indonesia,Asia,South-Eastern Asia,116.894444,-1.268333,763
-HLP,Halim Perdanakusuma International,Jakarta,Indonesia,Asia,South-Eastern Asia,106.891111,-6.266667,984
-KOE,El Tari International,Kupang,Indonesia,Asia,South-Eastern Asia,123.671111,-10.171667,1197
-BDO,Husein Sastranegara International,Bandung,Indonesia,Asia,South-Eastern Asia,107.576389,-6.900556,1222
-KDI,Haluoleo,Kendari,Indonesia,Asia,South-Eastern Asia,122.418333,-4.081667,1254
-PKN,Iskandar,Pangkalan Bun,Indonesia,Asia,South-Eastern Asia,111.673333,-2.705278,1271
-PLW,Mutiara SIS Al-Jufrie,Palu,Indonesia,Asia,South-Eastern Asia,119.909722,-0.918611,1281
-KTG,Ketapang Rahadi Osman,Ketapang,Indonesia,Asia,South-Eastern Asia,109.963611,-1.816667,1312
-PKY,Tjilik Riwut,Palangka Raya,Indonesia,Asia,South-Eastern Asia,113.942778,-2.225,1400
-BDJ,Syamsudin Noor International,Banjarmasin,Indonesia,Asia,South-Eastern Asia,114.7625,-3.442222,1467
-SOC,Adisumarmo International,Surakarta,Indonesia,Asia,South-Eastern Asia,110.756944,-7.516111,1613
-MLG,Abdul Rachman Saleh,Malang,Indonesia,Asia,South-Eastern Asia,112.714444,-7.926667,1639
-ENE,H. Hasan Aroeboesman,Ende,Indonesia,Asia,South-Eastern Asia,121.660556,-8.849167,1640
-MOF,Frans Xavier Seda,Maumere,Indonesia,Asia,South-Eastern Asia,122.236944,-8.640556,1648
-AAP,APT Pranoto Airport,Samarinda,Indonesia,Asia,South-Eastern Asia,117.255556,-0.373611,1672
-JOG,Adisutjipto International,Yogyakarta,Indonesia,Asia,South-Eastern Asia,110.431667,-7.788056,1696
-BWX,Blimbingsari,Banyuwangi,Indonesia,Asia,South-Eastern Asia,114.34,-8.310278,1719
-SWQ,Sultan Muhammad Kaharuddin III,Sumbawa Besar,Indonesia,Asia,South-Eastern Asia,117.411389,-8.488056,1750
-KSR,Haji Aroeppala,Selayar Regency,Indonesia,Asia,South-Eastern Asia,120.43866,-6.180135,1781
-TMC,Tambolaka,Tambolaka,Indonesia,Asia,South-Eastern Asia,119.244444,-9.409722,1841
-BMU,Sultan Muhammad Salahudin,Bima,Indonesia,Asia,South-Eastern Asia,118.687222,-8.539722,2029
+CGK,Soekarno–Hatta International,Jakarta,Indonesia,Asia,South-Eastern Asia,106.655833,-6.125556,86
+LOP,Lombok International,"Praya, Lombok",Indonesia,Asia,South-Eastern Asia,116.276667,-8.757222,283
+SUB,Juanda International,Surabaya,Indonesia,Asia,South-Eastern Asia,112.786944,-7.379722,397
+LBJ,Komodo,Labuan Bajo,Indonesia,Asia,South-Eastern Asia,119.889167,-8.486667,447
+YIA,Yogyakarta International Airport,Yogyakarta,Indonesia,Asia,South-Eastern Asia,110.05448,-7.907459,453
+UPG,Sultan Hasanuddin International,Makassar,Indonesia,Asia,South-Eastern Asia,119.554167,-5.061667,542
+SRG,Ahmad Yani International,Semarang,Indonesia,Asia,South-Eastern Asia,110.374167,-6.971389,604
+BPN,Sultan Aji Muhammad Sulaiman,Balikpapan,Indonesia,Asia,South-Eastern Asia,116.894444,-1.268333,737
+HLP,Halim Perdanakusuma International,Jakarta,Indonesia,Asia,South-Eastern Asia,106.891111,-6.266667,950
+BDO,Husein Sastranegara International,Bandung,Indonesia,Asia,South-Eastern Asia,107.576389,-6.900556,1178
+KOE,El Tari International,Kupang,Indonesia,Asia,South-Eastern Asia,123.671111,-10.171667,1194
+KDI,Haluoleo,Kendari,Indonesia,Asia,South-Eastern Asia,122.418333,-4.081667,1249
+PKN,Iskandar,Pangkalan Bun,Indonesia,Asia,South-Eastern Asia,111.673333,-2.705278,1273
+PLW,Mutiara SIS Al-Jufrie,Palu,Indonesia,Asia,South-Eastern Asia,119.909722,-0.918611,1301
+KTG,Ketapang Rahadi Osman,Ketapang,Indonesia,Asia,South-Eastern Asia,109.963611,-1.816667,1327
+PKY,Tjilik Riwut,Palangka Raya,Indonesia,Asia,South-Eastern Asia,113.942778,-2.225,1405
+BDJ,Syamsudin Noor International,Banjarmasin,Indonesia,Asia,South-Eastern Asia,114.7625,-3.442222,1438
+MLG,Abdul Rachman Saleh,Malang,Indonesia,Asia,South-Eastern Asia,112.714444,-7.926667,1617
+SOC,Adisumarmo International,Surakarta,Indonesia,Asia,South-Eastern Asia,110.756944,-7.516111,1636
+AAP,APT Pranoto Airport,Samarinda,Indonesia,Asia,South-Eastern Asia,117.255556,-0.373611,1648
+BWX,Blimbingsari,Banyuwangi,Indonesia,Asia,South-Eastern Asia,114.34,-8.310278,1688
+JOG,Adisutjipto International,Yogyakarta,Indonesia,Asia,South-Eastern Asia,110.431667,-7.788056,1730
+MOF,Frans Xavier Seda,Maumere,Indonesia,Asia,South-Eastern Asia,122.236944,-8.640556,1751
+ENE,H. Hasan Aroeboesman,Ende,Indonesia,Asia,South-Eastern Asia,121.660556,-8.849167,1769
+TMC,Tambolaka,Tambolaka,Indonesia,Asia,South-Eastern Asia,119.244444,-9.409722,1772
+BJW,Turelelo Soa,Bajawa,Indonesia,Asia,South-Eastern Asia,121.057778,-8.707778,1845
+SWQ,Sultan Muhammad Kaharuddin III,Sumbawa Besar,Indonesia,Asia,South-Eastern Asia,117.411389,-8.488056,1905
+KSR,Haji Aroeppala,Selayar Regency,Indonesia,Asia,South-Eastern Asia,120.43866,-6.180135,1929
+BMU,Sultan Muhammad Salahudin,Bima,Indonesia,Asia,South-Eastern Asia,118.687222,-8.539722,1956
 JBB,Notohadinegoro,Jember Regency,Indonesia,Asia,South-Eastern Asia,113.694444,-8.242222,2048
 BTW,Batu Licin,Batulicin,Indonesia,Asia,South-Eastern Asia,116.0,-3.45,2048
 KWB,Dewadaru Airport,Karimunjawa,Indonesia,Asia,South-Eastern Asia,110.478611,-5.801111,2048
 KBU,Gusti Syamsir Alam,Kotabaru Regency,Indonesia,Asia,South-Eastern Asia,116.164722,-3.296111,2048
 WGP,Umbu Mehang Kunda,Waingapu,Indonesia,Asia,South-Eastern Asia,120.301944,-9.669167,2048
 RTG,Frans Sales Lega,Ruteng,Indonesia,Asia,South-Eastern Asia,120.478056,-8.596111,2048
-BJW,Turelelo Soa,Bajawa,Indonesia,Asia,South-Eastern Asia,121.057778,-8.707778,2048
 SMQ,H. Asan,Sampit,Indonesia,Asia,South-Eastern Asia,112.975,-2.499167,2048
 KJT,Kertajati International,Kertajati,Indonesia,Asia,South-Eastern Asia,108.191111,-6.669167,2048
 MJU,Tampa Padang,Mamuju Regency,Indonesia,Asia,South-Eastern Asia,119.027778,-2.588333,2048
@@ -542,6 +542,7 @@ SAU,Sawu Airport,Sawu-Sawu Island,Indonesia,Asia,South-Eastern Asia,121.900002,-
 LLO,Palopo Lagaligo,Palopo,Indonesia,Asia,South-Eastern Asia,120.245,-3.0825,2048
 LKA,Gewayantana,Larantuka,Indonesia,Asia,South-Eastern Asia,123.000556,-8.274167,2048
 BUW,Baubau,Bau-Bau,Indonesia,Asia,South-Eastern Asia,122.568889,-5.4875,2048
+RAQ,Sugimanuru,Raha,Indonesia,Asia,South-Eastern Asia,122.566014,-4.763017,2048
 RTI,Roti David C. Saudale,Rote Island,Indonesia,Asia,South-Eastern Asia,123.075278,-10.766944,2048
 LWE,Wonopito,Lewoleba,Indonesia,Asia,South-Eastern Asia,123.438611,-8.361944,2048
 JFK,John F. Kennedy International Airport,New York,United States,North America,NY,-73.7781,40.6413,1
